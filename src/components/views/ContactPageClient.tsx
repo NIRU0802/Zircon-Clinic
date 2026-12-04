@@ -1,10 +1,11 @@
-﻿"use client";
+"use client";
 
 import Image from "next/image";
 import Layout from "@/components/layout/Layout";
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import { useForm } from "react-hook-form";
+import { sendGAEvent } from "@next/third-parties/google";
 
 import {
   fadeInUp,
@@ -203,6 +204,10 @@ export default function ContactPage() {
       console.log("FormSubmit response:", result);
 
       if (response.ok) {
+        sendGAEvent("event", "generate_lead", {
+          form_location: "contact_page",
+          treatment_interest: data.treatment_interest || "not_specified",
+        });
         setFormStatus("success");
 
         setResponseMessage(

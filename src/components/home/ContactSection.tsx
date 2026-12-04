@@ -21,6 +21,7 @@ import { SITE_CONFIG } from "@/utils/constants";
 
 import { useEffect, useState } from "react";
 import { useForm } from "react-hook-form";
+import { sendGAEvent } from "@next/third-parties/google";
 
 import { Calendar } from "@/components/ui/calendar";
 import {
@@ -266,6 +267,10 @@ const ContactSection = () => {
       -------------------------------------------------------- */
 
       if (response.ok) {
+        sendGAEvent("event", "generate_lead", {
+          form_location: "home_section",
+          treatment_interest: data.treatment_interest || "not_specified",
+        });
         setFormStatus("success");
 
         setResponseMessage(

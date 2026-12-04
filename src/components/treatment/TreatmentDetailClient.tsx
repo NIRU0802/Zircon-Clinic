@@ -1043,18 +1043,19 @@ export default function TreatmentDetailClient({
                         )}
                       </div>
                     </div>
-                    <AnimatePresence>
-                      {activeFaq === i && (
-                        <motion.p
-                          initial={{ height: 0, opacity: 0 }}
-                          animate={{ height: "auto", opacity: 1 }}
-                          exit={{ height: 0, opacity: 0 }}
-                          className="text-gray-600 text-sm leading-relaxed mt-4 overflow-hidden"
-                        >
-                          {faq.answer}
-                        </motion.p>
-                      )}
-                    </AnimatePresence>
+                    <div
+                    className={`grid transition-all duration-300 ${
+                      activeFaq === i
+                        ? "grid-rows-[1fr] opacity-100 mt-4"
+                        : "grid-rows-[0fr] opacity-0"
+                    }`}
+                  >
+                    <div className="overflow-hidden">
+                      <p className="text-gray-600 text-sm leading-relaxed">
+                        {faq.answer}
+                      </p>
+                    </div>
+                  </div>
                   </button>
                 </motion.div>
               ))}

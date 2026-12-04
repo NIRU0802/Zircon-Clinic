@@ -5,6 +5,7 @@ import BrandComparisonTable from "@/components/treatment/BrandComparisonTable";
 import { brandPriceList } from "@/data/treatments";
 import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
+import { pricingFaqs } from "@/data/pricingFaqs";
 import {
   FiCheck,
   FiArrowRight,
@@ -273,40 +274,6 @@ const traditionalVsImmediate = [
     label: "Total treatment visits",
     traditional: "6-8 visits",
     immediate: "3 Visits",
-  },
-];
-
-// ===== FAQ =====
-const pricingFaqs = [
-  {
-    question: "Are there any hidden charges?",
-    answer:
-      "Absolutely not. Our prices include consultation, procedure, materials, and follow-up visits. The price quoted is the price you pay. No surprises.",
-  },
-  {
-    question: "Do you offer EMI / installment options?",
-    answer:
-      "Yes! We offer 0% EMI options on treatments above ₹20,000 through multiple banking partners. EMI tenure from 3 to 24 months. No-cost EMI available on select plans.",
-  },
-  {
-    question: "What payment methods do you accept?",
-    answer:
-      "We accept cash, all major credit/debit cards, UPI (Google Pay, PhonePe, Paytm), bank transfers, and cheques. EMI through HDFC, ICICI, SBI, Bajaj Finserv, and more.",
-  },
-  {
-    question: "Does insurance cover dental implants?",
-    answer:
-      "Many dental insurance plans cover a portion of implant costs. We can provide detailed invoices and documentation for your insurance claim. Check with your provider for specifics.",
-  },
-  {
-    question: "Who is a good candidate for an Immediate Load Implant?",
-    answer:
-      "Most patients are suitable candidates for Immediate Load Implants after a thorough clinical evaluation. This treatment can also be successfully performed in many patients with diabetes, high blood pressure, or those taking blood thinners, provided their medical condition is well controlled and assessed by our dental team.",
-  },
-  {
-    question: "Why are your prices lower than other cities?",
-    answer:
-      "Pune offers excellent dental care at competitive prices compared to Mumbai or Delhi. We maintain affordability by optimizing operations while never compromising on quality of materials or care.",
   },
 ];
 
@@ -924,46 +891,47 @@ export default function PricingPage() {
             ))}
           </motion.div>
 
-          {/* Price Table */}
-          <motion.div
-            className="max-w-3xl mx-auto"
-            key={activeCategory}
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.3 }}
-          >
-            <div className="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm">
-              <div className="grid grid-cols-2 gap-4 px-6 py-4 bg-dark-950 text-white">
-                <div className="flex items-center gap-2">
-                  <span className="text-lg">
-                    {treatmentCategories[activeCategory].icon}
-                  </span>
-                  <span className="text-sm font-semibold tracking-wider uppercase">
-                    {treatmentCategories[activeCategory].category}
-                  </span>
-                </div>
-                <span className="text-sm font-semibold tracking-wider uppercase text-right">
-                  Price (₹)
-                </span>
-              </div>
+          {/* Price Tables: every category is in the HTML, only the active tab is shown */}
+          <div className="max-w-3xl mx-auto">
+            {treatmentCategories.map((cat, idx) => (
+              <div
+                key={cat.category}
+                role="tabpanel"
+                hidden={activeCategory !== idx}
+              >
+                <div className="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm">
+                  <div className="grid grid-cols-2 gap-4 px-6 py-4 bg-dark-950 text-white">
+                    <div className="flex items-center gap-2">
+                      <span className="text-lg">{cat.icon}</span>
+                      <h3 className="text-sm font-semibold tracking-wider uppercase">
+                        {cat.category}
+                      </h3>
+                    </div>
+                    <span className="text-sm font-semibold tracking-wider uppercase text-right">
+                      Price (₹)
+                    </span>
+                  </div>
 
-              {treatmentCategories[activeCategory].items.map((item, i) => (
-                <div
-                  key={i}
-                  className={`grid grid-cols-2 gap-4 px-6 py-4 items-center transition-colors hover:bg-primary-50 ${i !== treatmentCategories[activeCategory].items.length - 1
-                      ? "border-b border-gray-100"
-                      : ""
-                    }`}
-                >
-                  <span className="text-sm font-medium text-dark-900">
-                    {item.treatment}
-                  </span>
-                  <span className="text-sm font-bold text-primary-600 text-right">
-                    ₹{item.price}
-                  </span>
+                  {cat.items.map((item, i) => (
+                    <div
+                      key={item.treatment}
+                      className={`grid grid-cols-2 gap-4 px-6 py-4 items-center transition-colors hover:bg-primary-50 ${
+                        i !== cat.items.length - 1
+                          ? "border-b border-gray-100"
+                          : ""
+                      }`}
+                    >
+                      <span className="text-sm font-medium text-dark-900">
+                        {item.treatment}
+                      </span>
+                      <span className="text-sm font-bold text-primary-600 text-right">
+                        ₹{item.price}
+                      </span>
+                    </div>
+                  ))}
                 </div>
-              ))}
-            </div>
+              </div>
+            ))}
 
             <div className="mt-6 p-4 bg-gold-50 rounded-xl border border-gold-200">
               <p className="text-xs text-gray-600 text-center">
@@ -972,7 +940,7 @@ export default function PricingPage() {
                 <strong>0% EMI available</strong> on treatments above ₹20,000.
               </p>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -1388,18 +1356,19 @@ export default function PricingPage() {
                       )}
                     </div>
                   </div>
-                  <AnimatePresence>
-                    {activeFaq === i && (
-                      <motion.p
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: "auto", opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
-                        className="text-gray-600 text-sm leading-relaxed mt-4 overflow-hidden"
-                      >
+                  <div
+                    className={`grid transition-all duration-300 ${
+                      activeFaq === i
+                        ? "grid-rows-[1fr] opacity-100 mt-4"
+                        : "grid-rows-[0fr] opacity-0"
+                    }`}
+                  >
+                    <div className="overflow-hidden">
+                      <p className="text-gray-600 text-sm leading-relaxed">
                         {faq.answer}
-                      </motion.p>
-                    )}
-                  </AnimatePresence>
+                      </p>
+                    </div>
+                  </div>
                 </button>
               </motion.div>
             ))}

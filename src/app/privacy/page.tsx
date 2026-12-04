@@ -17,7 +17,7 @@ export default function PrivacyPage() {
         <div className="container-custom max-w-3xl">
           <p className="text-sm text-gray-400 mb-8">Last updated: January 2025</p>
           <h2 className="text-2xl font-heading font-bold mb-4">Your Privacy Matters</h2>
-          <p className="text-gray-600 mb-6 leading-relaxed">At Zircon Dental & Implant Clinic, Wakad, Pune, we are committed to protecting your personal information. This policy describes how we collect, use, and safeguard your data.</p>
+          <p className="text-gray-600 mb-6 leading-relaxed">At Zircon Dental & Implant Studio, Wakad, Pune, we are committed to protecting your personal information. This policy describes how we collect, use, and safeguard your data.</p>
           <h3 className="text-xl font-heading font-bold mb-3">Information We Collect</h3>
           <p className="text-gray-600 mb-6 leading-relaxed">We collect information you provide when booking appointments, filling forms, or contacting us — including name, email, phone, and dental history relevant to treatment.</p>
           <h3 className="text-xl font-heading font-bold mb-3">How We Use Your Information</h3>

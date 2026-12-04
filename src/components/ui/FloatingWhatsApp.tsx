@@ -6,7 +6,7 @@ import { SITE_CONFIG } from "@/utils/constants";
 
 const FloatingWhatsApp = () => {
   const message = encodeURIComponent(
-    "Hi! I'd like to book an appointment at Zircon Dental & Implant Clinic, Wakad."
+    "Hi! I'd like to book an appointment at Zircon Dental & Implant Studio, Wakad."
   );
 
   return (

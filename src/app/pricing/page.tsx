@@ -365,7 +365,7 @@ export default function PricingPage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.15 }}
           >
-            Transparent Pricing at Zircon Dental & Implant Clinic, Wakad
+            Transparent Pricing at Zircon Dental & Implant Studio, Wakad
           </motion.p>
 
           <motion.p
@@ -1078,7 +1078,7 @@ export default function PricingPage() {
                   </div>
                   <div className="text-center">
                     <h3 className="text-base sm:text-lg font-heading font-bold text-white">
-                      Zircon Dental & Implant Clinic
+                      Zircon Dental & Implant Studio
                     </h3>
                     <p className="text-gold-400 text-[10px] sm:text-xs tracking-[0.2em] uppercase">
                       Wakad, Pune — Prices for 2026
@@ -1491,7 +1491,7 @@ export default function PricingPage() {
                 </div>
                 <div className="text-left">
                   <p className="text-white text-sm font-semibold">
-                    Zircon Dental & Implant Clinic
+                    Zircon Dental & Implant Studio
                   </p>
                   <p className="text-gray-500 text-xs">
                     Shop No. 72, Western Avenue, Opp. Phoenix Mall Road,

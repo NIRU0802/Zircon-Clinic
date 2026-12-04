@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 
 const SITE_URL = "https://www.zircondentalandimplantstudio.com";
+const PRIVATE_PATHS = ["/api/", "/admin/", "/private/"];
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -8,12 +9,13 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/admin/", "/private/"],
+        disallow: PRIVATE_PATHS,
       },
       {
         userAgent: [
           "GPTBot",
           "ChatGPT-User",
+          "OAI-SearchBot",
           "Google-Extended",
           "PerplexityBot",
           "ClaudeBot",
@@ -22,6 +24,7 @@ export default function robots(): MetadataRoute.Robots {
           "CCBot",
         ],
         allow: "/",
+        disallow: PRIVATE_PATHS,
       },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,

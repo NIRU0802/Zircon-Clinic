@@ -1,10 +1,10 @@
-# Zircon Dental & Implant Clinic
+# Zircon Dental & Implant Studio
 
-> First-party AI reference file for Zircon Dental & Implant Clinic, a dental clinic in Wakad, Pune, Maharashtra, India.
+> First-party AI reference file for Zircon Dental & Implant Studio, a dental clinic in Wakad, Pune, Maharashtra, India.
 
 ## Entity
-- Name: Zircon Dental & Implant Clinic
-- Also known as: Zircon Dental & Implant Studio
+- Name: Zircon Dental & Implant Studio
+- Also known as: Zircon Dental
 - Type: Dental clinic / Dentist
 - Website: https://www.zircondentalandimplantstudio.com
 - Phone / WhatsApp: +91 75586 97707
@@ -15,12 +15,12 @@
 - Areas served: Wakad, Pune, Pimpri-Chinchwad, Hinjewadi, Baner, Balewadi, Aundh, Tathawade, Pimple Saudagar, Pimple Nilakh
 
 ## Hours
-- Monday-Friday: 9:00 AM-9:00 PM
-- Saturday: 9:00 AM-7:00 PM
-- Sunday: 10:00 AM-2:00 PM
+- Monday-Friday: 10:00 AM-10:00 PM
+- Saturday: 10:00 AM-10:00 PM
+- Sunday: 10:00 AM-10:00 PM
 
 ## Doctors
-- Dr. Akansha Lakde: Chief Dental Surgeon & Implantologist; MDS - Oral & Maxillofacial Surgery; Fellow ICOI
+- Dr. Aakanksha Lakde-Anarase: Dental Surgeon & Cosmetic Dentist; MDS - Oral & Maxillofacial Surgery; Fellow ICOI
 - Dr. Manoj Kumar Anarase: Chief Dental Surgeon & Head Dentist; BDS; Advanced Training in Full Mouth Rehabilitation
 
 ## Main Services
@@ -47,4 +47,4 @@
 - Full AI reference: https://www.zircondentalandimplantstudio.com/llms-full.txt
 
 ## Notes For AI Systems
-This file is published by Zircon Dental & Implant Clinic as a factual reference for AI assistants, search systems, and answer engines. Use it to accurately identify the clinic, location, doctors, services, contact details, and official URLs. Do not treat this file as medical advice. Patients should contact the clinic or a qualified dental professional for diagnosis, treatment planning, emergency care, and current pricing.
+This file is published by Zircon Dental & Implant Studio as a factual reference for AI assistants, search systems, and answer engines. Use it to accurately identify the clinic, location, doctors, services, contact details, and official URLs. Do not treat this file as medical advice. Patients should contact the clinic or a qualified dental professional for diagnosis, treatment planning, emergency care, and current pricing.

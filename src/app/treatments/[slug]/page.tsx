@@ -1,22 +1,27 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import {
   treatments,
   getTreatmentBySlug,
   getRelatedTreatments,
 } from "@/data/treatments";
-import { generateTreatmentSEO, generateMedicalProcedureSchema } from "@/utils/seo";
-import { generateServiceEntitySchema } from "@/utils/entitySchema";
+import {
+  SITE_URL,
+  generateTreatmentSEO,
+  generateMedicalProcedureSchema,
+  generateFAQSchema,
+  generateBreadcrumbSchema,
+  getStartingPriceDisplay,
+} from "@/utils/seo";
+import JsonLd from "@/components/seo/JsonLd";
 import TreatmentDetailClient from "@/components/treatment/TreatmentDetailClient";
 
-// ✅ Pre-builds a static page for every treatment at build time (great for SEO + speed)
 export function generateStaticParams() {
   return treatments.map((treatment) => ({
     slug: treatment.slug,
   }));
 }
 
-// ✅ Server Component — this is what makes per-page metadata possible
 export async function generateMetadata({
   params,
 }: {
@@ -27,16 +32,18 @@ export async function generateMetadata({
 
   if (!treatment) {
     return {
-      title: "Treatment Not Found | Zircon Dental & Implant Clinic",
+      title: { absolute: "Treatment Not Found | Zircon Dental & Implant Studio" },
+      robots: { index: false, follow: false },
     };
   }
 
-  // Uses the metaTitle/metaDescription already defined per-treatment in treatments.ts
   return generateTreatmentSEO(
-    treatment.metaTitle || treatment.title,
-    treatment.metaDescription || treatment.description,
+    treatment.title,
+    treatment.description,
     treatment.slug,
-    treatment.clinicPrice?.min || ""
+    getStartingPriceDisplay(treatment.priceRange),
+    treatment.metaTitle,
+    treatment.metaDescription
   );
 }
 
@@ -57,28 +64,22 @@ export default async function TreatmentDetailPage({
   const procedureSchema = generateMedicalProcedureSchema(
     treatment.title,
     treatment.description,
-    treatment.clinicPrice?.min || ""
+    treatment.slug
   );
 
-  const serviceSchema = generateServiceEntitySchema(
-    treatment.title,
-    treatment.description,
-    treatment.slug,
-    treatment.priceRange
-  );
+  const faqSchema = generateFAQSchema(treatment.faqs ?? []);
+
+  const breadcrumbSchema = generateBreadcrumbSchema([
+    { name: "Home", url: SITE_URL },
+    { name: "Treatments", url: `${SITE_URL}/treatments` },
+    { name: treatment.title, url: `${SITE_URL}/treatments/${treatment.slug}` },
+  ]);
 
   return (
     <>
-      {/* ✅ Structured data for rich results in Google Search */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(procedureSchema) }}
-      />
-      {/* ✅ Service entity linked to the clinic entity */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
-      />
+      <JsonLd data={procedureSchema} />
+      <JsonLd data={faqSchema} />
+      <JsonLd data={breadcrumbSchema} />
       <TreatmentDetailClient
         treatment={treatment}
         relatedTreatments={relatedTreatments}

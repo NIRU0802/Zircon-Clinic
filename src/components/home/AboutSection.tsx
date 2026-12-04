@@ -121,7 +121,7 @@ const AboutSection = () => {
             </h2>
 
             <p className="subtitle mb-6">
-              At Zircon Dental & Implant Clinic, we combine cutting-edge
+              At Zircon Dental & Implant Studio, we combine cutting-edge
               technology with artistic precision to deliver transformative
               dental results that look naturally beautiful.
             </p>

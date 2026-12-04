@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const SITE_URL = "https://www.zircondentalandimplantstudio.com";
 export const BASE_URL = SITE_URL;
 
-export const CLINIC_NAME = "Zircon Dental & Implant Clinic";
+export const CLINIC_NAME = "Zircon Dental & Implant Studio";
 
 export const CLINIC = {
   name: CLINIC_NAME,
@@ -16,7 +16,7 @@ export const CLINIC = {
 export const DEFAULT_OG_IMAGE = "/images/Logo.png";
 
 export const DEFAULT_DESCRIPTION =
-  "Zircon Dental & Implant Clinic is a modern dental clinic in Wakad, Pune, offering dental implants, root canal treatment, braces, aligners, crowns, veneers, teeth whitening and comprehensive dental care.";
+  "Zircon Dental & Implant Studio is a modern dental clinic in Wakad, Pune, offering dental implants, root canal treatment, braces, aligners, crowns, veneers, teeth whitening and comprehensive dental care.";
 
 export const DEFAULT_KEYWORDS = [
   "dentist in pune",
@@ -225,8 +225,8 @@ function generateDoctorSchema() {
     "@context": "https://schema.org",
     "@type": "Dentist",
     "@id": `${SITE_URL}/#dr-akansha-lakde`,
-    name: "Dr. Akansha Lakde",
-    jobTitle: "Chief Dental Surgeon & Implantologist",
+    name: "Dr. Aakanksha Lakde-Anarase",
+    jobTitle: "Dental Surgeon & Cosmetic Dentist",
     worksFor: { "@id": `${SITE_URL}/#dentist` },
     url: `${SITE_URL}/about`,
     medicalSpecialty: "Dentistry",

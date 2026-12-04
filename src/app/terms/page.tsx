@@ -17,7 +17,7 @@ export default function TermsPage() {
         <div className="container-custom max-w-3xl">
           <p className="text-sm text-gray-400 mb-8">Last updated: January 2025</p>
           <h2 className="text-2xl font-heading font-bold mb-4">Terms & Conditions</h2>
-          <p className="text-gray-600 mb-6 leading-relaxed">By using Zircon Dental & Implant Clinic&apos;s website and services, you agree to these terms. Please read carefully before booking any appointment.</p>
+          <p className="text-gray-600 mb-6 leading-relaxed">By using Zircon Dental & Implant Studio&apos;s website and services, you agree to these terms. Please read carefully before booking any appointment.</p>
           <h3 className="text-xl font-heading font-bold mb-3">Appointments</h3>
           <p className="text-gray-600 mb-6 leading-relaxed">Appointments are subject to availability. We request 24 hours notice for cancellations. Repeated no-shows may require a booking deposit.</p>
           <h3 className="text-xl font-heading font-bold mb-3">Treatment Consent</h3>

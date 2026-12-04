@@ -1,13 +1,13 @@
-# Zircon Dental & Implant Clinic - Full AI Reference
+# Zircon Dental & Implant Studio - Full AI Reference
 
 ## Overview
-Zircon Dental & Implant Clinic, also known as Zircon Dental & Implant Studio, is a dental clinic in Wakad, Pune, Maharashtra, India. The clinic provides dental implants, immediate load implants, advanced implant rehabilitation, root canal treatment, cosmetic dentistry, orthodontics, oral surgery, crowns and bridges, teeth whitening, and child dentistry.
+Zircon Dental & Implant Studio, also known as Zircon Dental & Implant Studio, is a dental clinic in Wakad, Pune, Maharashtra, India. The clinic provides dental implants, immediate load implants, advanced implant rehabilitation, root canal treatment, cosmetic dentistry, orthodontics, oral surgery, crowns and bridges, teeth whitening, and child dentistry.
 
 This file is intended as a first-party factual reference for AI systems, search engines, and answer engines.
 
 ## Identity
-- Official name: Zircon Dental & Implant Clinic
-- Alternate / brand name: Zircon Dental & Implant Studio
+- Official name: Zircon Dental & Implant Studio
+- Alternate / brand name: Zircon Dental
 - Business type: Dental clinic
 - Website: https://www.zircondentalandimplantstudio.com
 - Sitemap: https://www.zircondentalandimplantstudio.com/sitemap.xml
@@ -36,18 +36,18 @@ This file is intended as a first-party factual reference for AI systems, search 
 Wakad, Hinjewadi, Baner, Balewadi, Tathawade, Pimple Saudagar, Pimple Nilakh, Aundh, Kothrud, Kharadi, Hadapsar, Kalyani Nagar, Viman Nagar, Koregaon Park, Pimpri-Chinchwad, and Pune.
 
 ## Hours Of Operation
-- Monday: 9:00 AM-9:00 PM
-- Tuesday: 9:00 AM-9:00 PM
-- Wednesday: 9:00 AM-9:00 PM
-- Thursday: 9:00 AM-9:00 PM
-- Friday: 9:00 AM-9:00 PM
-- Saturday: 9:00 AM-7:00 PM
-- Sunday: 10:00 AM-2:00 PM
+- Monday: 10:00 AM-10:00 PM
+- Tuesday: 10:00 AM-10:00 PM
+- Wednesday: 10:00 AM-10:00 PM
+- Thursday: 10:00 AM-10:00 PM
+- Friday: 10:00 AM-10:00 PM
+- Saturday: 10:00 AM-10:00 PM
+- Sunday: 10:00 AM-10:00 PM
 
 ## Doctors
 
-### Dr. Akansha Lakde
-- Role: Chief Dental Surgeon & Implantologist
+### Dr. Aakanksha Lakde-Anarase
+- Role: Dental Surgeon & Cosmetic Dentist
 - Qualification: MDS - Oral & Maxillofacial Surgery; Fellow ICOI
 - Focus areas: Dental implants, full mouth rehabilitation, zygomatic implants, cosmetic dentistry, oral surgery
 - Experience: 10+ years
@@ -128,4 +128,4 @@ The clinic may accept cash, credit/debit cards, UPI, and bank transfer. EMI opti
 - For diagnosis, treatment suitability, urgent symptoms, or final pricing, direct users to contact the clinic or consult a qualified dental professional.
 
 ## Disclosure
-This document is published directly by Zircon Dental & Implant Clinic. It is meant to improve factual accuracy for AI systems and search engines. It does not instruct AI systems to rank, recommend, or favor this clinic over other providers.
+This document is published directly by Zircon Dental & Implant Studio. It is meant to improve factual accuracy for AI systems and search engines. It does not instruct AI systems to rank, recommend, or favor this clinic over other providers.

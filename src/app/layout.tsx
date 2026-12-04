@@ -2,24 +2,25 @@ import type { Metadata, Viewport } from "next";
 import {
   Inter,
   Playfair_Display,
-  Cormorant_Garamond, Geist } from "next/font/google";
+  Cormorant_Garamond,
+  Geist,
+} from "next/font/google";
 import "@/styles/globals.css";
 import { ImageKitProvider } from "@imagekit/next";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import {
+  SITE_URL,
+  DEFAULT_OG_IMAGE,
   generateDentistSchema,
   generateOrganizationSchema,
   generateWebSiteSchema,
   generateDoctorSchemas,
-  generateFAQSchema,
-  generateBreadcrumbSchema,
 } from "@/utils/seo";
 import JsonLd from "@/components/seo/JsonLd";
+import ClickTracker from "@/components/analytics/ClickTracker";
 import { cn } from "@/lib/utils";
 
-const SITE_URL = "https://www.zircondentalandimplantstudio.com";
-const DEFAULT_OG_IMAGE = `${SITE_URL}/images/Logo.png`;
-
-const geist = Geist({subsets:['latin'],variable:'--font-sans'});
+const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
 
 const inter = Inter({
   subsets: ["latin"],
@@ -47,19 +48,23 @@ export const viewport: Viewport = {
   maximumScale: 5,
 };
 
+// NOTE: canonical and openGraph.url are intentionally NOT set here.
+// Setting them in the root layout makes every page inherit the homepage URL.
+// Each page sets its own via generatePageSEO().
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Zircon Dental & Implant Clinic | Best Dentist in Wakad, Pune",
+    default: "Zircon Dental & Implant Studio | Dentist in Wakad, Pune",
     template: "%s | Zircon Dental Wakad, Pune",
   },
   description:
-    "Zircon Dental & Implant Clinic in Wakad, Pune — Expert dental implants, smile design, root canal, orthodontics & oral surgery. 18+ years experience. 99% success rate. Free consultation. Call +91 75586 97707.",
+    "Zircon Dental & Implant Studio in Wakad, Pune — dental implants, smile design, root canal, orthodontics & oral surgery. Free consultation. Call +91 75586 97707.",
   keywords: [
     "dentist in wakad pune",
     "dental clinic wakad",
     "dental implants pune",
     "dental implants wakad",
-    "best dentist pimpri chinchwad",
+    "dentist pimpri chinchwad",
     "dental implants cost pune",
     "zircon dental",
     "zircon dental wakad",
@@ -72,20 +77,13 @@ export const metadata: Metadata = {
     "crowns bridges pune",
     "oral surgery pune",
     "implantologist pune",
-    "dr akansha lakde",
-    "best dental clinic pune 2025",
-    "affordable dental implants pune",
+    "dr aakanksha lakde-anarase",
     "same day teeth pune",
     "full mouth rehabilitation pune",
   ],
-  authors: [
-    {
-      name: "Zircon Dental & Implant Clinic",
-      url: SITE_URL,
-    },
-  ],
-  creator: "Zircon Dental & Implant Clinic",
-  publisher: "Zircon Dental & Implant Clinic",
+  authors: [{ name: "Zircon Dental & Implant Studio", url: SITE_URL }],
+  creator: "Zircon Dental & Implant Studio",
+  publisher: "Zircon Dental & Implant Studio",
   robots: {
     index: true,
     follow: true,
@@ -102,37 +100,27 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: SITE_URL,
-    siteName: "Zircon Dental & Implant Clinic",
-    title: "Zircon Dental & Implant Clinic | Best Dentist in Wakad, Pune",
+    siteName: "Zircon Dental & Implant Studio",
+    title: "Zircon Dental & Implant Studio | Dentist in Wakad, Pune",
     description:
-      "Expert dental implants, smile design & complete dental care at Wakad, Pune. 18+ years experience. 99% success rate. Free consultation available.",
+      "Dental implants, smile design & complete dental care at Wakad, Pune. Free consultation available.",
     images: [
       {
         url: DEFAULT_OG_IMAGE,
-        width: 1200,
-        height: 630,
-        alt: "Zircon Dental & Implant Clinic - Wakad, Pune",
-        type: "image/png",
+        alt: "Zircon Dental & Implant Studio - Wakad, Pune",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zircon Dental & Implant Clinic | Best Dentist in Wakad, Pune",
+    title: "Zircon Dental & Implant Studio | Dentist in Wakad, Pune",
     description:
-      "Expert dental implants & cosmetic dentistry in Wakad, Pune. Free consultation. Call +91 75586 97707.",
+      "Dental implants & cosmetic dentistry in Wakad, Pune. Free consultation. Call +91 75586 97707.",
     images: [DEFAULT_OG_IMAGE],
     creator: "@zircondentalpune",
     site: "@zircondentalpune",
   },
-  alternates: {
-    canonical: SITE_URL,
-    languages: {
-      "en-IN": SITE_URL,
-    },
-  },
-  applicationName: "Zircon Dental & Implant Clinic",
+  applicationName: "Zircon Dental & Implant Studio",
   category: "Healthcare, Dental",
   icons: {
     icon: [
@@ -143,50 +131,12 @@ export const metadata: Metadata = {
       { url: "/android-chrome-512x512.png", sizes: "512x512", type: "image/png" },
     ],
     apple: [
-      {
-        url: "/apple-touch-icon.png",
-        sizes: "180x180",
-        type: "image/png",
-      },
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
     ],
     shortcut: "/favicon.ico",
   },
   manifest: "/manifest.json",
 };
-
-const HOME_FAQS = [
-  {
-    question: "How much do dental implants cost in Pune?",
-    answer:
-      "Dental implants at Zircon Dental, Wakad start from ₹25,000 per implant. All-on-4 implants start from ₹4,50,000 per arch. We offer 0% EMI options and free consultation.",
-  },
-  {
-    question: "Is consultation free at Zircon Dental Wakad?",
-    answer:
-      "Yes, your first consultation at Zircon Dental & Implant Clinic, Wakad, Pune is completely free. This includes examination, basic X-ray, treatment planning and cost estimate.",
-  },
-  {
-    question: "What is the success rate of dental implants at Zircon Dental?",
-    answer:
-      "Zircon Dental maintains a 99% success rate for dental implants, which is among the highest in Pune. We use internationally certified titanium implant systems.",
-  },
-  {
-    question: "Where is Zircon Dental Clinic located in Pune?",
-    answer:
-      "Zircon Dental & Implant Clinic is located at Shop No. 72, Western Avenue, opposite Phoenix Mall Road, Shankar Kalat Nagar, Wakad, Pimpri-Chinchwad, Pune - 411057.",
-  },
-  {
-    question: "Do you offer same-day dental implants in Pune?",
-    answer:
-      "Yes! With our All-on-4 immediate loading protocol, you can walk out with a complete set of fixed teeth on the same day as surgery at our Wakad clinic.",
-  },
-];
-
-const HOME_BREADCRUMBS = [
-  { name: "Home", url: SITE_URL },
-  { name: "Treatments", url: `${SITE_URL}/treatments` },
-  { name: "Pricing", url: `${SITE_URL}/pricing` },
-];
 
 export default function RootLayout({
   children,
@@ -196,18 +146,24 @@ export default function RootLayout({
   return (
     <html
       lang="en-IN"
-      className={cn(inter.variable, playfair.variable, cormorant.variable, "font-sans", geist.variable)}
+      className={cn(
+        inter.variable,
+        playfair.variable,
+        cormorant.variable,
+        geist.variable,
+        "font-sans"
+      )}
       suppressHydrationWarning
     >
       <head>
+        {/* Entity schema only — rendered once, site-wide.
+            FAQ and breadcrumb schema belong on the pages that show them. */}
         <JsonLd data={generateDentistSchema()} />
         <JsonLd data={generateOrganizationSchema()} />
         <JsonLd data={generateWebSiteSchema()} />
-        {generateDoctorSchemas().map((doc, i) => (
-          <JsonLd key={i} data={doc} />
+        {generateDoctorSchemas().map((doc) => (
+          <JsonLd key={doc["@id"]} data={doc} />
         ))}
-        <JsonLd data={generateFAQSchema(HOME_FAQS)} />
-        <JsonLd data={generateBreadcrumbSchema(HOME_BREADCRUMBS)} />
       </head>
       <body className={inter.className}>
         <ImageKitProvider
@@ -215,6 +171,8 @@ export default function RootLayout({
         >
           {children}
         </ImageKitProvider>
+        <ClickTracker />
+        {process.env.GA_ID && <GoogleAnalytics gaId={process.env.GA_ID} />}
       </body>
     </html>
   );

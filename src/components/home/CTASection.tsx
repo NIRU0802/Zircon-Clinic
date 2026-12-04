@@ -65,7 +65,7 @@ const CTASection = () => {
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
           >
-            Visit Zircon Dental & Implant Clinic, opposite Phoenix Mall
+            Visit Zircon Dental & Implant Studio, opposite Phoenix Mall
             Road. Expert consultation, transparent pricing, and a smile
             you&apos;ll love — guaranteed.
           </motion.p>

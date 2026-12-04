@@ -526,7 +526,7 @@ export default function AboutPage() {
                   ...doctors[0],
                   image: "/images/doctors/dr-manoj-anarase.webp",
                 }}
-                roleLabel="Chief Implantologist"
+                roleLabel="Chief Dental Surgeon & Head Dentist"
                 accent="primary"
                 expertise={["Dental Implants", "Full Mouth Rehab", "All-on-4", "Bone Grafting"]}
                 highlights={[
@@ -575,7 +575,7 @@ export default function AboutPage() {
                   ...doctors[1],
                   image: "/images/doctors/dr-akansha-lakde.webp",
                 }}
-                roleLabel="Prosthodontist & Cosmetic Specialist"
+                roleLabel="Dental Surgeon & Cosmetic Dentist"
                 accent="gold"
                 expertise={["Smile Design", "Crowns & Bridges", "Veneers", "CAD/CAM Dentistry"]}
                 highlights={[

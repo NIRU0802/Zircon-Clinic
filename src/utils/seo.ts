@@ -1,11 +1,8 @@
-// F:\Work\ANITIGRAVITY\clinic-site\zircon\src\utils\seo.ts
-
-
 import type { Metadata } from "next";
 
 export const SITE_URL = "https://www.zircondentalandimplantstudio.com";
 
-export const CLINIC_NAME = "Zircon Dental & Implant Clinic";
+export const CLINIC_NAME = "Zircon Dental & Implant Studio";
 
 export const CLINIC_SHORT_NAME = "Zircon Dental";
 
@@ -19,16 +16,18 @@ export const LOCATION = {
   countryCode: "IN",
   address:
     "Shop No. 72, Western Avenue, Opp. Phoenix Mall Road, Wakad, Pune 411057, India",
-  // ✅ Verified accurate coordinates (matches SITE_CONFIG.coordinates in utils/constants.ts)
+  // Matches SITE_CONFIG.coordinates in utils/constants.ts
   latitude: 18.602580182434046,
   longitude: 73.75416581077242,
   mapUrl: "https://maps.app.goo.gl/GDjxUeF31CDmJMYF9",
 };
 
-export const DEFAULT_OG_IMAGE = "/images/Logo.png";
+export const LOGO_PATH = "/images/Logo.png";
+export const LOGO_URL = `${SITE_URL}${LOGO_PATH}`;
+export const DEFAULT_OG_IMAGE = LOGO_PATH;
 
 export const DEFAULT_DESCRIPTION =
-  "Zircon Dental & Implant Clinic is a modern dental clinic in Wakad, Pune, offering dental implants, root canal treatment, braces, aligners, crowns, veneers, teeth whitening and comprehensive dental care.";
+  "Zircon Dental & Implant Studio is a modern dental clinic in Wakad, Pune, offering dental implants, root canal treatment, braces, aligners, crowns, veneers, teeth whitening and comprehensive dental care.";
 
 export const DEFAULT_KEYWORDS = [
   "dentist in pune",
@@ -45,15 +44,15 @@ export const DEFAULT_KEYWORDS = [
   "zircon dental pune",
 ];
 
-// ✅ Hardcoded doctor roster — single source of truth for Physician schema.
-// Keep in sync with src/data/doctors.ts (display copy) if that file changes.
+// Single source of truth for doctor schema.
+// Keep in sync with src/data/doctors.ts (display copy).
 export const DOCTORS = [
   {
     id: "dr-akansha-lakde",
-    name: "Dr. Akansha Lakde",
-    jobTitle: "Chief Dental Surgeon & Implantologist",
+    name: "Dr. Aakanksha Lakde-Anarase",
+    jobTitle: "Dental Surgeon & Cosmetic Dentist",
     description:
-      "Oral and maxillofacial surgeon specializing in dental implants and full mouth rehabilitation at Zircon Dental & Implant Clinic, Wakad, Pune.",
+      "Oral and maxillofacial surgeon specializing in dental implants and full mouth rehabilitation at Zircon Dental & Implant Studio, Wakad, Pune.",
     credentials: [
       "MDS - Oral & Maxillofacial Surgery",
       "Fellow - International Congress of Oral Implantologists (ICOI)",
@@ -64,7 +63,7 @@ export const DOCTORS = [
     name: "Dr. Manoj Kumar Anarase",
     jobTitle: "Chief Dental Surgeon & Head Dentist",
     description:
-      "Dental surgeon specializing in full mouth rehabilitation, dental implants, and single-visit root canal treatment at Zircon Dental & Implant Clinic, Wakad, Pune.",
+      "Dental surgeon specializing in full mouth rehabilitation, dental implants, and single-visit root canal treatment at Zircon Dental & Implant Studio, Wakad, Pune.",
     credentials: ["Bachelor of Dental Surgery (BDS)"],
   },
 ] as const;
@@ -86,9 +85,7 @@ function normalizeSlug(slug = ""): string {
 export function getCanonicalUrl(slug = ""): string {
   const normalizedSlug = normalizeSlug(slug);
 
-  return normalizedSlug
-    ? `${SITE_URL}/${normalizedSlug}`
-    : SITE_URL;
+  return normalizedSlug ? `${SITE_URL}/${normalizedSlug}` : SITE_URL;
 }
 
 export function getAbsoluteImageUrl(image = DEFAULT_OG_IMAGE): string {
@@ -97,6 +94,17 @@ export function getAbsoluteImageUrl(image = DEFAULT_OG_IMAGE): string {
   }
 
   return `${SITE_URL}${image.startsWith("/") ? image : `/${image}`}`;
+}
+
+/**
+ * Pulls the first ₹ amount out of strings like "₹25,000 - ₹50,000 per implant".
+ * Returns display form ("₹25,000") or "" if none found.
+ * Ignores USD values on purpose.
+ */
+export function getStartingPriceDisplay(text?: string): string {
+  if (!text) return "";
+  const match = text.match(/₹\s?[\d,]+/);
+  return match ? match[0].replace(/\s/g, "") : "";
 }
 
 export function generatePageSEO({
@@ -112,22 +120,18 @@ export function generatePageSEO({
   const imageUrl = getAbsoluteImageUrl(image);
 
   const mergedKeywords = Array.from(
-    new Set([
-      ...keywords,
-      ...DEFAULT_KEYWORDS,
-    ])
+    new Set([...keywords, ...DEFAULT_KEYWORDS])
   );
 
   return {
-    title,
+    // absolute: use the title exactly as given, so the root layout's
+    // "%s | Zircon Dental Wakad, Pune" template is not appended twice.
+    title: { absolute: title },
     description,
     keywords: mergedKeywords,
 
     robots: noIndex
-      ? {
-          index: false,
-          follow: false,
-        }
+      ? { index: false, follow: false }
       : {
           index: true,
           follow: true,
@@ -154,8 +158,6 @@ export function generatePageSEO({
       images: [
         {
           url: imageUrl,
-          width: 1200,
-          height: 630,
           alt: `${title} | ${CLINIC_NAME}`,
         },
       ],
@@ -174,63 +176,67 @@ export function generateTreatmentSEO(
   treatmentName: string,
   description: string,
   slug: string,
-  price?: string
+  price?: string,
+  metaTitle?: string,
+  metaDescription?: string
 ): Metadata {
-  const normalizedTreatment = treatmentName.trim();
+  const name = treatmentName.trim();
+  const lower = name.toLowerCase();
 
-  const treatmentSlug = normalizedTreatment
+  const treatmentSlug = name
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
   const locationKeywords = [
-    `${normalizedTreatment.toLowerCase()} pune`,
-    `${normalizedTreatment.toLowerCase()} wakad`,
-    `${normalizedTreatment.toLowerCase()} pimpri chinchwad`,
-    `${normalizedTreatment.toLowerCase()} maharashtra`,
-    `best ${normalizedTreatment.toLowerCase()} pune`,
-    `best ${normalizedTreatment.toLowerCase()} wakad`,
+    `${lower} pune`,
+    `${lower} wakad`,
+    `${lower} pimpri chinchwad`,
+    `${lower} maharashtra`,
+    `${lower} cost pune`,
+    `best ${lower} pune`,
+    `best ${lower} wakad`,
   ];
 
-  const priceText = price
-    ? ` Starting from ${price}.`
-    : "";
+  const priceText = price ? ` Starting from ${price}.` : "";
+
+  const title = metaTitle?.trim() || `${name} in Pune | ${CLINIC_SHORT_NAME}`;
+
+  const finalDescription =
+    metaDescription?.trim() ||
+    `${description}${priceText} Get expert ${lower} treatment at ${CLINIC_NAME}, Wakad, Pune. Book a dental consultation today.`;
 
   return generatePageSEO({
-    title: `${normalizedTreatment} in Pune | ${CLINIC_SHORT_NAME}`,
-    description:
-      `${description}${priceText} Get expert ${normalizedTreatment.toLowerCase()} treatment at ${CLINIC_NAME}, Wakad, Pune. Book a dental consultation today.`,
+    title,
+    description: finalDescription,
     keywords: locationKeywords,
     slug: `treatments/${slug || treatmentSlug}`,
   });
 }
 
 /**
- * Main clinic entity (Dentist/LocalBusiness).
- * This is the canonical, stable representation of the clinic entity.
- * Render once, site-wide, in the root layout.
+ * Main clinic entity. Render once, site-wide, in the root layout.
  */
 export function generateDentistSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": ["Dentist", "LocalBusiness"],
+    "@type": "Dentist",
     "@id": `${SITE_URL}/#dentist`,
     name: CLINIC_NAME,
-    alternateName: "Zircon Dental & Implant Studio",
+    alternateName: CLINIC_SHORT_NAME,
     url: SITE_URL,
-    logo: `${SITE_URL}/logo.png`,
-    image: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
+    logo: LOGO_URL,
+    image: LOGO_URL,
     description: DEFAULT_DESCRIPTION,
     telephone: "+917558697707",
     email: "Zircondental77@gmail.com",
     priceRange: "₹₹",
     currenciesAccepted: "INR",
-    paymentAccepted: "Cash, Credit Card, Debit Card, UPI, Bank Transfer, EMI",
+    paymentAccepted: "Cash, Credit Card, Debit Card, UPI, Bank Transfer",
 
     address: {
       "@type": "PostalAddress",
-      streetAddress:
-        "Shop No. 72, Western Avenue, Opp. Phoenix Mall Road",
+      streetAddress: "Shop No. 72, Western Avenue, Opp. Phoenix Mall Road",
       addressLocality: "Wakad",
       addressRegion: "Maharashtra",
       postalCode: "411057",
@@ -267,21 +273,17 @@ export function generateDentistSchema() {
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        opens: "09:00",
-        closes: "21:00",
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: "Saturday",
-        opens: "09:00",
-        closes: "19:00",
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: "Sunday",
+        dayOfWeek: [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday",
+        ],
         opens: "10:00",
-        closes: "14:00",
+        closes: "22:00",
       },
     ],
 
@@ -299,8 +301,8 @@ export function generateDentistSchema() {
     parentOrganization: { "@id": `${SITE_URL}/#organization` },
 
     sameAs: [
-      "https://instagram.com/zircondentalpune",
-      "https://facebook.com/zircondentalpune",
+      "https://www.instagram.com/zircondental_pune",
+      "https://www.facebook.com/Zircondentalandimplantstudio",
     ],
   };
 }
@@ -312,11 +314,11 @@ export function generateOrganizationSchema() {
     "@id": `${SITE_URL}/#organization`,
     name: CLINIC_NAME,
     url: SITE_URL,
-    logo: `${SITE_URL}/logo.png`,
+    logo: LOGO_URL,
     description: DEFAULT_DESCRIPTION,
     sameAs: [
-      "https://instagram.com/zircondentalpune",
-      "https://facebook.com/zircondentalpune",
+      "https://www.instagram.com/zircondental_pune",
+      "https://www.facebook.com/Zircondentalandimplantstudio",
     ],
   };
 }
@@ -329,20 +331,12 @@ export function generateWebSiteSchema() {
     name: CLINIC_NAME,
     url: SITE_URL,
     description: DEFAULT_DESCRIPTION,
-    publisher: {
-      "@id": `${SITE_URL}/#organization`,
-    },
-    about: {
-      "@id": `${SITE_URL}/#dentist`,
-    },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    about: { "@id": `${SITE_URL}/#dentist` },
     inLanguage: "en-IN",
   };
 }
 
-/**
- * Doctor entities (Physician schema), each explicitly linked back to the
- * clinic entity via `worksFor`. Rendered once, site-wide, in the root layout.
- */
 export function generateDoctorSchemas() {
   return DOCTORS.map((doc) => ({
     "@context": "https://schema.org",
@@ -372,21 +366,14 @@ export function generateWebPageSchema(
     url,
     name: title,
     description,
-    isPartOf: {
-      "@id": `${SITE_URL}/#website`,
-    },
-    about: {
-      "@id": `${SITE_URL}/#dentist`,
-    },
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    about: { "@id": `${SITE_URL}/#dentist` },
     inLanguage: "en-IN",
   };
 }
 
 export function generateBreadcrumbSchema(
-  items: Array<{
-    name: string;
-    url: string;
-  }>
+  items: Array<{ name: string; url: string }>
 ) {
   return {
     "@context": "https://schema.org",
@@ -395,17 +382,16 @@ export function generateBreadcrumbSchema(
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
-      item: item.url.startsWith("http")
-        ? item.url
-        : getCanonicalUrl(item.url),
+      item: item.url.startsWith("http") ? item.url : getCanonicalUrl(item.url),
     })),
   };
 }
 
+/**
+ */
 export function generateMedicalProcedureSchema(
   name: string,
   description: string,
-  price?: string,
   slug?: string
 ) {
   const schema: Record<string, unknown> = {
@@ -413,48 +399,25 @@ export function generateMedicalProcedureSchema(
     "@type": "MedicalProcedure",
     name,
     description,
-    procedureType: {
-      "@type": "MedicalProcedureType",
-      name: "Therapeutic Procedure",
-    },
+    procedureType: "https://schema.org/TherapeuticProcedure",
     relevantSpecialty: {
       "@type": "MedicalSpecialty",
       name: "Dentistry",
     },
-    provider: {
-      "@type": "Dentist",
-      "@id": `${SITE_URL}/#dentist`,
-      name: CLINIC_NAME,
-    },
+    provider: { "@id": `${SITE_URL}/#dentist` },
   };
 
   if (slug) {
-    schema["@id"] = `${getCanonicalUrl(`treatments/${slug}`)}#service`;
+    schema["@id"] = `${getCanonicalUrl(`treatments/${slug}`)}#procedure`;
     schema.url = getCanonicalUrl(`treatments/${slug}`);
-  }
-
-  if (price) {
-    schema.offers = {
-      "@type": "Offer",
-      price,
-      priceCurrency: "INR",
-      availability: "https://schema.org/InStock",
-      seller: {
-        "@type": "Dentist",
-        "@id": `${SITE_URL}/#dentist`,
-        name: CLINIC_NAME,
-      },
-    };
   }
 
   return schema;
 }
 
+/** Only use with FAQs that are visible on the same page. */
 export function generateFAQSchema(
-  faqs: Array<{
-    question: string;
-    answer: string;
-  }>
+  faqs: Array<{ question: string; answer: string }>
 ) {
   if (!faqs.length) {
     return null;
@@ -474,6 +437,7 @@ export function generateFAQSchema(
   };
 }
 
+/** Only use with real, verifiable reviews that appear on the page. */
 export function generateReviewSchema(
   reviews: Array<{
     name: string;
@@ -493,10 +457,7 @@ export function generateReviewSchema(
     name: CLINIC_NAME,
     review: reviews.map((review) => ({
       "@type": "Review",
-      author: {
-        "@type": "Person",
-        name: review.name,
-      },
+      author: { "@type": "Person", name: review.name },
       reviewRating: {
         "@type": "Rating",
         ratingValue: review.rating,

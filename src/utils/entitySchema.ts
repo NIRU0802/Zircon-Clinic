@@ -17,8 +17,8 @@ export function generateEntitySchema() {
     "@type": ["Dentist", "LocalBusiness"],
     "@id": DENTIST_ID,
 
-    name: "Zircon Dental & Implant Clinic",
-    alternateName: "Zircon Dental & Implant Studio",
+    name: "Zircon Dental & Implant Studio",
+    alternateName: "Zircon Dental",
     url: BASE_URL,
     telephone: "+917558697707",
     email: "Zircondental77@gmail.com",
@@ -27,7 +27,7 @@ export function generateEntitySchema() {
     paymentAccepted: "Cash, Credit Card, Debit Card, UPI, Bank Transfer, EMI",
 
     description:
-      "Zircon Dental & Implant Clinic is a dental clinic in Wakad, Pune, Maharashtra, offering dental implants, immediate-load implants, root canal treatment, orthodontics, cosmetic dentistry, and child dentistry.",
+      "Zircon Dental & Implant Studio is a dental clinic in Wakad, Pune, Maharashtra, offering dental implants, immediate-load implants, root canal treatment, orthodontics, cosmetic dentistry, and child dentistry.",
 
     address: {
       "@type": "PostalAddress",
@@ -92,8 +92,8 @@ export function generateEntitySchema() {
     parentOrganization: { "@id": ORG_ID },
 
     sameAs: [
-      "https://instagram.com/zircondentalpune",
-      "https://facebook.com/zircondentalpune",
+      "https://www.instagram.com/zircondental_pune",
+      "https://www.facebook.com/Zircondentalandimplantstudio",
     ],
   };
 }
@@ -103,12 +103,12 @@ export function generateOrganizationEntitySchema() {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": ORG_ID,
-    name: "Zircon Dental & Implant Clinic",
+    name: "Zircon Dental & Implant Studio",
     url: BASE_URL,
     logo: `${BASE_URL}/logo.png`,
     sameAs: [
-      "https://instagram.com/zircondentalpune",
-      "https://facebook.com/zircondentalpune",
+      "https://www.instagram.com/zircondental_pune",
+      "https://www.facebook.com/Zircondentalandimplantstudio",
     ],
   };
 }
@@ -118,7 +118,7 @@ export function generateWebsiteEntitySchema() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "@id": WEBSITE_ID,
-    name: "Zircon Dental & Implant Clinic",
+    name: "Zircon Dental & Implant Studio",
     url: BASE_URL,
     inLanguage: "en-IN",
     publisher: { "@id": ORG_ID },
@@ -135,10 +135,10 @@ export function generateDoctorEntitySchemas() {
       "@context": "https://schema.org",
       "@type": "Physician",
       "@id": DOCTOR_AKANSHA_ID,
-      name: "Dr. Akansha Lakde",
-      jobTitle: "Chief Dental Surgeon & Implantologist",
+      name: "Dr. Aakanksha Lakde-Anarase",
+      jobTitle: "Dental Surgeon & Cosmetic Dentist",
       description:
-        "Oral and maxillofacial surgeon specializing in dental implants and full mouth rehabilitation at Zircon Dental & Implant Clinic, Wakad, Pune.",
+        "Oral and maxillofacial surgeon specializing in dental implants and full mouth rehabilitation at Zircon Dental & Implant Studio, Wakad, Pune.",
       medicalSpecialty: "Dentistry",
       worksFor: { "@id": DENTIST_ID },
       url: getCanonicalUrl("about"),
@@ -154,7 +154,7 @@ export function generateDoctorEntitySchemas() {
       name: "Dr. Manoj Kumar Anarase",
       jobTitle: "Chief Dental Surgeon & Head Dentist",
       description:
-        "Dental surgeon specializing in full mouth rehabilitation, dental implants, and single-visit root canal treatment at Zircon Dental & Implant Clinic, Wakad, Pune.",
+        "Dental surgeon specializing in full mouth rehabilitation, dental implants, and single-visit root canal treatment at Zircon Dental & Implant Studio, Wakad, Pune.",
       medicalSpecialty: "Dentistry",
       worksFor: { "@id": DENTIST_ID },
       url: getCanonicalUrl("about"),

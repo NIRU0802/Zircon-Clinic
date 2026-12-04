@@ -9,8 +9,12 @@ export const SITE_CONFIG = {
   phone: "+91 75586 97707",
   email: "Zircondental77@gmail.com",
 
+  // Exactly as shown on the Google Business Profile. Keep identical everywhere.
   address:
-    "Shop No. 72, Western Avenue, Western High Street, Opp. Phoenix Mall of the Millennium, Shankar Kalat Nagar, Wakad, Pimpri-Chinchwad, Maharashtra 411057",
+    "Shop No. 72, Western High St, Opp. Phoenix Mall Road, Shankar Kalat Nagar, Wakad, Pimpri-Chinchwad, Maharashtra 411057",
+
+  streetAddress:
+    "Shop No. 72, Western High St, Opp. Phoenix Mall Road, Shankar Kalat Nagar",
 
   shortAddress: "Opp. Phoenix Mall, Wakad, Pune",
 
@@ -22,8 +26,10 @@ export const SITE_CONFIG = {
   whatsapp: "917558697707",
 
   // Opens Google Maps
-  googleMapsUrl:
-    "https://maps.app.goo.gl/GDjxUeF31CDmJMYF9",
+  googleMapsUrl: "https://maps.app.goo.gl/GDjxUeF31CDmJMYF9",
+
+  // Google Business Profile ID (from the Google search link)
+  googleCid: "17298049995189301349",
 
   // Embedded Google Map
   googleMapsEmbed:
@@ -39,15 +45,24 @@ export const SITE_CONFIG = {
     facebook: "https://www.facebook.com/Zircondentalandimplantstudio",
   },
 
+  // Shown on the website
   workingHours: {
-
-    weekdays: "9:00 AM - 9:00 PM",
-
-    saturday: "9:00 AM - 7:00 PM",
-
-    sunday: "10:00 AM - 2:00 PM",
-
+    weekdays: "10:00 AM - 22:00 PM",
+    saturday: "10:00 AM - 22:00 PM",
+    sunday: "10:00 AM - 22:00 PM",
   },
+
+  // Same hours in machine-readable form (used by schema and llms files).
+  // If you change workingHours above, change this too.
+  hours: [
+    {
+      days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "10:00",
+      closes: "22:00",
+    },
+    { days: ["Saturday"], opens: "10:00", closes: "22:00" },
+    { days: ["Sunday"], opens: "10:00", closes: "10:00" },
+  ],
 };
 
 export const STATS = [

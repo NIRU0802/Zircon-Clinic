@@ -1,6 +1,14 @@
+
+@import "./themes.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* =========================================================
+   ZIRCON DENTAL & IMPLANT STUDIO
+   GLOBAL STYLES
+   ========================================================= */
 
 @layer base {
   * {
@@ -16,7 +24,9 @@
   }
 
   body {
-    @apply bg-white text-dark-800 font-body overflow-x-hidden;
+    @apply font-body overflow-x-hidden;
+    background: var(--gradient-gold-white);
+    color: var(--color-text);
   }
 
   ::selection {
@@ -28,7 +38,7 @@
   }
 
   ::-webkit-scrollbar-track {
-    @apply bg-gray-100;
+    background: var(--color-background);
   }
 
   ::-webkit-scrollbar-thumb {
@@ -41,6 +51,8 @@
 }
 
 @layer components {
+  /* Glass effects */
+
   .glass-effect {
     @apply bg-white/10 backdrop-blur-lg border border-white/20;
   }
@@ -49,7 +61,8 @@
     @apply bg-dark-900/80 backdrop-blur-lg border border-white/10;
   }
 
-  /* ✅ Updated gradient to teal */
+  /* Typography gradients */
+
   .text-gradient {
     @apply bg-clip-text text-transparent bg-gradient-to-r from-primary-600 via-primary-500 to-primary-400;
   }
@@ -58,12 +71,12 @@
     @apply bg-clip-text text-transparent bg-gradient-to-r from-gold-400 via-gold-500 to-gold-600;
   }
 
-  /* ✅ Updated CTA gradient to blue */
   .text-gradient-cta {
     @apply bg-clip-text text-transparent bg-gradient-to-r from-cta-600 via-cta-500 to-cta-600;
   }
 
-  /* ✅ Updated buttons to teal + blue */
+  /* Buttons: existing brand styling preserved */
+
   .btn-primary {
     @apply relative inline-flex items-center justify-center px-8 py-4 text-sm font-semibold tracking-wider uppercase text-white bg-primary-600 rounded-full overflow-hidden transition-all duration-500 hover:bg-primary-700 hover:shadow-primary hover:-translate-y-0.5;
   }
@@ -80,6 +93,8 @@
     @apply relative inline-flex items-center justify-center px-8 py-4 text-sm font-semibold tracking-wider uppercase text-dark-900 bg-gold-gradient rounded-full overflow-hidden transition-all duration-500 hover:shadow-gold hover:-translate-y-0.5;
   }
 
+  /* Layout */
+
   .section-padding {
     @apply py-20 md:py-28 lg:py-32;
   }
@@ -88,9 +103,14 @@
     @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
   }
 
+  /* Premium cards */
+
   .card-premium {
-    @apply bg-white rounded-2xl shadow-premium overflow-hidden transition-all duration-500 hover:shadow-premium-lg hover:-translate-y-2;
+    @apply rounded-2xl shadow-premium overflow-hidden transition-all duration-500 hover:shadow-premium-lg hover:-translate-y-2;
+    background: var(--color-surface);
   }
+
+  /* Headings */
 
   .heading-xl {
     @apply text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-heading font-bold leading-tight;
@@ -108,6 +128,8 @@
     @apply text-lg md:text-xl text-dark-500 leading-relaxed font-light;
   }
 
+  /* Image effects */
+
   .image-shine {
     @apply relative overflow-hidden;
   }
@@ -118,12 +140,48 @@
     animation: shimmer 3s infinite;
   }
 
+  /* Dividers */
+
   .divider-gradient {
     @apply h-px bg-gradient-to-r from-transparent via-primary-500 to-transparent;
   }
 
+  /* Decorative elements */
+
   .blur-blob {
     @apply absolute rounded-full blur-3xl opacity-20;
+  }
+
+  /* =======================================================
+     GOLD & WHITE SECTION BACKGROUNDS
+     ======================================================= */
+
+  .section-gold-white {
+    background: var(--gradient-gold-white);
+  }
+
+  .section-gold-white-reverse {
+    background: var(--gradient-gold-white-reverse);
+  }
+
+  .section-gold-soft {
+    background: var(--gradient-gold-soft);
+  }
+
+  .section-gold-solid {
+    background: var(--color-background-alt);
+  }
+
+  .section-white {
+    background: var(--color-surface);
+  }
+
+  .bg-gold-white {
+    background: var(--gradient-gold-white);
+  }
+
+  .bg-gold-white-reverse {
+    background: var(--gradient-gold-white-reverse);
   }
 }
 
@@ -131,15 +189,19 @@
   .animation-delay-200 {
     animation-delay: 200ms;
   }
+
   .animation-delay-400 {
     animation-delay: 400ms;
   }
+
   .animation-delay-600 {
     animation-delay: 600ms;
   }
+
   .animation-delay-800 {
     animation-delay: 800ms;
   }
+
   .animation-delay-1000 {
     animation-delay: 1000ms;
   }
@@ -164,6 +226,7 @@
       black 90%,
       transparent
     );
+
     mask-image: linear-gradient(
       to bottom,
       transparent,
@@ -172,4 +235,92 @@
       transparent
     );
   }
+}
+
+/* =========================================================
+   GLOBAL GOLD & WHITE THEME
+   ========================================================= */
+
+html[data-theme="gold-white"] body {
+  background: var(--gradient-gold-white);
+}
+
+/* Allow the body gradient to show through transparent sections. */
+
+html[data-theme="gold-white"] main {
+  background: transparent;
+}
+
+/* Reusable section background classes */
+
+html[data-theme="gold-white"] .section-gold-white,
+html[data-theme="gold-white"] .bg-gold-white {
+  background: var(--gradient-gold-white);
+}
+
+html[data-theme="gold-white"] .section-gold-white-reverse,
+html[data-theme="gold-white"] .bg-gold-white-reverse {
+  background: var(--gradient-gold-white-reverse);
+}
+
+html[data-theme="gold-white"] .section-gold-soft {
+  background: var(--gradient-gold-soft);
+}
+
+html[data-theme="gold-white"] .section-gold-solid {
+  background: var(--color-background-alt);
+}
+
+
+/* =========================================================
+   CENTRALIZED SECTION BACKGROUND APPLICATION
+   All main content sections inherit the selected theme.
+   ========================================================= */
+
+html[data-theme] body {
+  background: var(--section-background);
+}
+
+/* Main page background */
+
+html[data-theme] main {
+  background: transparent;
+}
+
+/* Direct page sections */
+
+html[data-theme] main > section,
+html[data-theme] main > div > section,
+
+/* Sections using the shared section-padding utility */
+
+html[data-theme] main section.section-padding {
+  background: var(--section-background) !important;
+}
+
+/* Optional alternate section background */
+
+html[data-theme] main > section:nth-of-type(even),
+html[data-theme] main > div > section:nth-of-type(even) {
+  background: var(--section-background-reverse) !important;
+}
+
+/* Preserve white cards and content surfaces */
+
+html[data-theme] .card-premium {
+  background: var(--color-surface);
+}
+
+/* Explicitly reusable section background classes */
+
+.section-theme {
+  background: var(--section-background) !important;
+}
+
+.section-theme-reverse {
+  background: var(--section-background-reverse) !important;
+}
+
+.section-theme-soft {
+  background: var(--section-background-soft) !important;
 }

@@ -157,9 +157,8 @@ const TestimonialsSection = () => {
           <SectionTitle
             badge="⭐ 4.9 Google Rating"
             subtitle="Patient Testimonials"
-            title='What Our <span class="text-primary-300">Patients</span> Say'
+            title='What Our <span class="text-[#B68A45]">Patients</span> Say'
             description="Real experiences from patients who trusted Zircon Dental & Implant Studio for their smile transformation."
-            light
           />
         </div>
 
@@ -259,13 +258,13 @@ const TestimonialsSection = () => {
 
               <span className="hidden h-4 w-px bg-white/20 sm:block" />
 
-              <span className="text-xs font-medium text-white/65 sm:text-sm">
+              <span className="text-xs font-semibold text-[#294B48] sm:text-sm">
                 Trusted by thousands of patients across Pune
               </span>
 
-              <span className="hidden h-4 w-px bg-white/20 sm:block" />
+              <span className="hidden h-4 w-px bg-[#B8DCD5] sm:block" />
 
-              <span className="flex items-center gap-1.5 text-xs font-semibold text-primary-300">
+              <span className="flex items-center gap-1.5 text-xs font-semibold text-[#94703A]">
                 <FiCheckCircle className="h-3.5 w-3.5" />
                 Patient Care You Can Trust
               </span>

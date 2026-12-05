@@ -1,3 +1,4 @@
+
 import Layout from "@/components/layout/Layout";
 import HeroSection from "@/components/home/HeroSection";
 import AboutSection from "@/components/home/AboutSection";
@@ -5,7 +6,7 @@ import TreatmentsSection from "@/components/home/TreatmentsSection";
 import PricingSection from "@/components/home/PricingSection";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 import StatsCounter from "@/components/home/StatsCounter";
-import VideoSection from "@/components/home/VideoSection";
+// import VideoSection from "@/components/home/VideoSection";
 import TestimonialsSection from "@/components/home/TestimonialsSection";
 import DoctorsSection from "@/components/home/DoctorsSection";
 import GallerySection from "@/components/home/GallerySection";
@@ -49,7 +50,10 @@ export default function Home() {
         <PricingSection />
         <StatsCounter />
         <WhyChooseUs />
-        <VideoSection />
+
+        {/* Virtual Tour temporarily disabled */}
+        {/* <VideoSection /> */}
+
         <DoctorsSection />
         <TestimonialsSection />
         <GallerySection />

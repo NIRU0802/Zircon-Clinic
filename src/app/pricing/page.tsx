@@ -12,7 +12,7 @@ import PricingPageClient from "@/components/views/PricingPageClient";
 
 const TITLE = "Dental Treatment Cost in Pune | Zircon Dental Wakad";
 const DESCRIPTION =
-  "Dental implant, root canal, braces, crown and cosmetic dentistry price ranges in Pune. EMI options and consultation at Zircon Dental, Wakad.";
+  "Dental implant, root canal, braces, crown and cosmetic dentistry price ranges in Pune at Zircon Dental, Wakad.";
 
 export const metadata: Metadata = generatePageSEO({
   title: TITLE,

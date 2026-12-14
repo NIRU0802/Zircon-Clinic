@@ -15,16 +15,16 @@ import {
 const features = [
   {
     icon: FiAward,
-    title: "10+ Years of Expertise",
+    title: "Dental Care Team",
     description:
-      "Experienced dental professionals with strong expertise in implants, full mouth rehabilitation & cosmetic dentistry.",
+      "Dental services including implants, full mouth rehabilitation and cosmetic dentistry.",
     color: "from-primary-500 to-primary-400",
   },
   {
     icon: FiShield,
-    title: "Advanced 3D Technology",
+    title: "Treatment Planning",
     description:
-      "CBCT scanning, CAD/CAM, digital impressions & guided surgery for precise, predictable treatment planning.",
+      "Treatment options are discussed with patients based on their clinical assessment.",
     color: "from-cta-600 to-blue-500",
   },
   {
@@ -36,23 +36,23 @@ const features = [
   },
   {
     icon: FiUsers,
-    title: "10,000+ Patients",
+    title: "Wakad, Pune",
     description:
-      "A growing patient community across Pune with a focus on quality treatment, safety, and long-term results.",
+      "Zircon Dental & Implant Studio is located in Wakad, opposite Phoenix Mall Road.",
     color: "from-amber-500 to-yellow-500",
   },
   {
     icon: FiStar,
-    title: "Premium Clinic Experience",
+    title: "Clinic Environment",
     description:
       "A modern dental environment at Wakad designed around patient comfort, hygiene, privacy, and convenience.",
     color: "from-violet-500 to-purple-500",
   },
   {
     icon: FiZap,
-    title: "Efficient Treatment Options",
+    title: "Treatment Options",
     description:
-      "Selected treatments may be completed faster with advanced planning, digital workflows, and single-visit procedures where appropriate.",
+      "Available treatment options and timing depend on individual assessment.",
     color: "from-orange-500 to-amber-500",
   },
 ];
@@ -72,9 +72,9 @@ const WhyChooseUs = () => {
 
       <div className="container-custom relative z-10">
         <SectionTitle
-          badge="Trusted by 10,000+ Patients"
+          badge="Dental clinic in Wakad, Pune"
           subtitle="Why Choose Us"
-          title='Why Pune Trusts <span class="text-gradient">Zircon Dental</span> for Their Smile'
+          title='Dental care at <span class="text-gradient">Zircon Dental</span>'
           description="We are committed to delivering precise, safe, and personalized dental care at our Wakad clinic, combining modern technology with a patient-first approach."
         />
 

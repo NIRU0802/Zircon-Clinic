@@ -24,7 +24,7 @@ export interface Doctor {
   qualification: string;
   specialization: string;
   image: string;
-  experience: string;
+  experience?: string;
   description: string;
 }
 

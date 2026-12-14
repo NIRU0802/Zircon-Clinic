@@ -24,7 +24,7 @@ export function generateEntitySchema() {
     email: "Zircondental77@gmail.com",
     priceRange: "₹₹",
     currenciesAccepted: "INR",
-    paymentAccepted: "Cash, Credit Card, Debit Card, UPI, Bank Transfer, EMI",
+    paymentAccepted: "Cash, Credit/Debit Cards, UPI and Bank Transfer",
 
     description:
       "Zircon Dental & Implant Studio is a dental clinic in Wakad, Pune, Maharashtra, offering dental implants, immediate-load implants, root canal treatment, orthodontics, cosmetic dentistry, and child dentistry.",
@@ -142,10 +142,7 @@ export function generateDoctorEntitySchemas() {
       medicalSpecialty: "Dentistry",
       worksFor: { "@id": DENTIST_ID },
       url: getCanonicalUrl("about"),
-      hasCredential: [
-        "MDS - Oral & Maxillofacial Surgery",
-        "Fellow - International Congress of Oral Implantologists (ICOI)",
-      ],
+      hasCredential: [],
     },
     {
       "@context": "https://schema.org",
@@ -158,7 +155,7 @@ export function generateDoctorEntitySchemas() {
       medicalSpecialty: "Dentistry",
       worksFor: { "@id": DENTIST_ID },
       url: getCanonicalUrl("about"),
-      hasCredential: ["Bachelor of Dental Surgery (BDS)"],
+      hasCredential: [],
     },
   ];
 }

@@ -11,38 +11,23 @@ export const immediateLoadImplants: TreatmentDetail = {
 
     heroImage: "/images/treatments/immediate-load-implants.png",
 
-    tagline: "Walk in with missing teeth. Walk out with a confident smile the same day.",
+    tagline: "Treatment options for missing teeth, based on clinical assessment.",
 
     description:
-        "Immediate Load Implants, also known as Same-Day Dental Implants or Teeth-in-a-Day, allow eligible patients to receive dental implants and fixed temporary teeth in a single visit.",
+        "Immediate load implant options may include a temporary restoration for selected cases. Suitability and timing are determined after clinical assessment.",
 
     longDescription:
-        "Immediate Load Implants are an advanced implant technique that allows carefully selected patients to leave the clinic with fixed temporary teeth on the very same day as implant placement. Instead of waiting several months without teeth, you can enjoy immediate function, improved appearance, and restored confidence while the implants naturally fuse with your jawbone. Using 3D CBCT imaging, digital smile planning, and premium implant systems, our specialists determine whether immediate loading is the safest and most predictable option for you.",
+        "Immediate load implants may include temporary teeth for selected cases. Suitability and timing are determined after clinical assessment.",
 
-    successRate: "99%",
-
-    badge: "Same-Day Teeth",
+    badge: "Immediate Load Implants",
 
     metaTitle:
-        "Immediate Load Dental Implants in Pune | Same Day Teeth | Zircon Dental",
+        "Immediate Load Implant Options in Pune | Zircon Dental",
 
     metaDescription:
-        "Get fixed teeth on the same day with Immediate Load Dental Implants in Wakad, Pune. Advanced digital planning, experienced implantologists & flexible EMI.",
+        "Information about immediate load implant options in Wakad, Pune. Suitability and timing depend on clinical assessment.",
 
-    heroStats: [
-        {
-            label: "Success",
-            value: "99%",
-        },
-        {
-            label: "Treatment",
-            value: "Same Day",
-        },
-        {
-            label: "Recovery",
-            value: "Fast",
-        },
-    ],
+    heroStats: [],
 
     showPriceComparison: true,
 
@@ -112,7 +97,7 @@ export const immediateLoadImplants: TreatmentDetail = {
         title: "What Are Immediate Load Implants?",
 
         description:
-            "Immediate Load Implants are an advanced dental implant procedure where implants are placed and fixed temporary teeth are attached within 24 hours. Instead of waiting several months without teeth, qualified patients can smile, speak, and eat with confidence immediately after treatment.",
+            "Immediate load implant treatment may involve attaching a temporary restoration after implant placement. Whether this approach is suitable depends on clinical assessment.",
 
         parts: [
             {
@@ -123,7 +108,7 @@ export const immediateLoadImplants: TreatmentDetail = {
             {
                 name: "Immediate Temporary Crown",
                 description:
-                    "A fixed temporary tooth attached on the same day.",
+                    "A fixed temporary tooth attached following clinical assessment.",
             },
             {
                 name: "Final Zirconia Crown",
@@ -134,39 +119,39 @@ export const immediateLoadImplants: TreatmentDetail = {
     },
     benefits: [
         {
-            title: "Same-Day Smile",
+            title: "Temporary Restoration",
             description:
-                "Leave the clinic with fixed temporary teeth on the same day of implant placement.",
+                "A temporary restoration may be considered for selected cases following clinical assessment.",
             icon: "⚡",
         },
         {
             title: "Immediate Confidence",
             description:
-                "Smile, speak, and attend social events without waiting months for replacement teeth.",
+                "Treatment timing and restoration options are discussed during clinical assessment.",
             icon: "😁",
         },
         {
             title: "Preserves Jaw Bone",
             description:
-                "Dental implants stimulate the jawbone and help prevent bone loss after tooth extraction.",
+                "The dentist can discuss how replacing a missing tooth may relate to oral health and bone changes.",
             icon: "🦴",
         },
         {
             title: "Natural Appearance",
             description:
-                "Temporary and final restorations are designed to closely match your natural smile.",
+                "Restoration materials and appearance are discussed as part of treatment planning.",
             icon: "✨",
         },
         {
             title: "Comfortable Eating",
             description:
-                "Enjoy improved chewing ability with fixed teeth instead of removable dentures.",
+                "The dentist can discuss expected function and restoration options for your case.",
             icon: "🍎",
         },
         {
             title: "Long-Term Solution",
             description:
-                "With proper care, implants can provide a durable and long-lasting replacement for missing teeth.",
+                "Implant maintenance and expected longevity vary by patient and are discussed during treatment planning.",
             icon: "🏆",
         },
     ],
@@ -182,7 +167,7 @@ export const immediateLoadImplants: TreatmentDetail = {
                 "Same-day temporary crown",
                 "3D guided implant placement",
                 "Natural aesthetics",
-                "Lifetime implant support",
+                "Follow-up care as discussed with the clinic",
             ],
         },
         {
@@ -244,7 +229,7 @@ export const immediateLoadImplants: TreatmentDetail = {
         },
         {
             title: "Temporary Teeth Placement",
-            duration: "Same Day",
+            duration: "Case dependent",
             description:
                 "A fixed temporary crown or bridge is attached immediately after implant placement.",
         },
@@ -283,7 +268,7 @@ export const immediateLoadImplants: TreatmentDetail = {
                 "Premium implant brand",
                 "Digital guided surgery",
                 "Immediate temporary crown",
-                "Extended warranty",
+
             ],
         },
         {
@@ -299,30 +284,13 @@ export const immediateLoadImplants: TreatmentDetail = {
         },
     ],
 
-    emiStarting: "₹2,999/month",
-    beforeAfterCases: [
-        {
-            title: "Single Tooth Replacement",
-            description:
-                "Missing front tooth restored with an immediate implant and temporary crown on the same day.",
-        },
-        {
-            title: "Immediate Smile Makeover",
-            description:
-                "Multiple missing teeth replaced with fixed temporary teeth in one visit.",
-        },
-        {
-            title: "Full Arch Immediate Loading",
-            description:
-                "Complete upper arch restored with immediate fixed teeth using advanced implant techniques.",
-        },
-    ],
+    beforeAfterCases: [],
 
     faqs: [
         {
             question: "What are Immediate Load Implants?",
             answer:
-                "Immediate Load Implants are dental implants where a temporary fixed crown or bridge is attached within 24 hours of implant placement, allowing patients to leave with functional teeth on the same day.",
+                "Immediate load implants may involve a temporary crown or bridge after implant placement in selected cases. Suitability and timing are determined following clinical assessment.",
         },
         {
             question: "Is everyone eligible for same-day implants?",
@@ -330,36 +298,30 @@ export const immediateLoadImplants: TreatmentDetail = {
                 "No. Eligibility depends on bone quality, bone quantity, overall oral health, and implant stability. A CBCT scan helps determine if immediate loading is suitable.",
         },
         {
-            question: "Will I receive permanent teeth on the same day?",
+            question: "Will I receive permanent teeth following clinical assessment?",
             answer:
-                "No. You'll receive high-quality temporary fixed teeth immediately. After 3–4 months of healing, they are replaced with permanent zirconia or ceramic crowns.",
+                "A temporary restoration may be considered in selected cases. The timing and type of final restoration depend on healing and clinical assessment.",
         },
         {
             question: "Is the procedure painful?",
             answer:
-                "The procedure is performed under local anesthesia, making it comfortable. Mild swelling or soreness may occur for a few days and is easily managed with medication.",
+                "Local anesthesia may be used during treatment. Temporary soreness or swelling can occur; discuss pain management and expected recovery with your dentist.",
         },
         {
             question: "How long do Immediate Load Implants last?",
             answer:
-                "With proper oral hygiene and regular dental check-ups, implants can last for decades, while the final crowns typically last 10–15 years or more.",
+                "Implant and restoration longevity varies by patient and depends on several clinical and maintenance factors. Your dentist can discuss expectations for your case.",
         },
         {
             question: "Can I eat normally after surgery?",
             answer:
                 "Soft foods are recommended during the initial healing period. Once healing is complete and the final crowns are placed, you can comfortably enjoy most foods.",
         },
-        {
-            question: "How successful are Immediate Load Implants?",
-            answer:
-                "When performed on suitable candidates by experienced implant specialists, Immediate Load Implants have a success rate of over 99*%.",
-        },
     ],
 
-    whyChooseUs:
-        "Our implant specialists use advanced CBCT imaging, digital smile planning, computer-guided implant surgery, and internationally trusted implant systems to deliver safe, predictable, and natural-looking same-day smiles. Every treatment is customized to maximize long-term success and patient comfort.",
+    whyChooseUs: "Treatment options and information are discussed following clinical assessment.",
 
-    duration: "Same-day procedure, final teeth in 3 days",
+    duration: "Treatment timing depends on clinical assessment",
 
     recovery: "2–5 days",
 

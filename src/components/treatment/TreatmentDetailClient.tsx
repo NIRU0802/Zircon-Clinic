@@ -174,14 +174,6 @@ export default function TreatmentDetailClient({
                 </span>
               </div>
             )}
-            {treatment.successRate && (
-              <div className="flex items-center gap-2 px-4 py-2 bg-white/5 border border-white/10 rounded-full">
-                <FiStar className="w-4 h-4 text-gold-400" />
-                <span className="text-xs text-gray-300">
-                  {treatment.successRate} Success Rate
-                </span>
-              </div>
-            )}
             {treatment.priceRange && (
               <div className="flex items-center gap-2 px-4 py-2 bg-white/5 border border-white/10 rounded-full">
                 <span className="text-xs text-gold-400 font-bold">₹</span>
@@ -205,7 +197,7 @@ export default function TreatmentDetailClient({
               size="lg"
               icon={<FiArrowRight />}
             >
-              Book Free Consultation
+              Book Consultation
             </GradientButton>
             <a
               href={`tel:${SITE_CONFIG.phone}`}
@@ -696,11 +688,6 @@ export default function TreatmentDetailClient({
                             {plan.price}
                           </span>
                         </div>
-                        {treatment.emiStarting && (
-                          <p className="text-xs text-gray-400 mt-2">
-                            EMI from ₹{treatment.emiStarting}/month
-                          </p>
-                        )}
                       </div>
 
                       <div className="h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent mb-8" />
@@ -738,193 +725,9 @@ export default function TreatmentDetailClient({
               )}
             </motion.div>
 
-            {/* EMI note */}
-            <motion.div
-              className="text-center mt-10"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-            >
-              <div className="inline-flex items-center gap-3 px-6 py-3 bg-green-50 rounded-full border border-green-200">
-                <span className="text-lg">💳</span>
-                <p className="text-sm text-green-800">
-                  <strong>0% EMI Available</strong> — Starting from ₹
-                  {treatment.emiStarting}/month on select plans
-                </p>
-              </div>
-            </motion.div>
           </div>
         </section>
       )}
-
-      {/* ========================================
-          PRICE COMPARISON
-      ======================================== */}
-      {treatment.showPriceComparison &&
-        treatment.priceComparison.length > 0 && (
-          <section className="section-padding bg-gray-50">
-            <div className="container-custom">
-              <motion.div
-                className="text-center mb-16"
-                variants={fadeInUp}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true }}
-              >
-                <span className="inline-flex items-center gap-2 text-sm font-semibold tracking-[0.25em] uppercase text-primary-500 mb-4">
-                  <span className="w-8 h-px bg-primary-500" />
-                  Global Comparison
-                  <span className="w-8 h-px bg-primary-500" />
-                </span>
-                <h2 className="heading-lg text-dark-900 mb-3">
-                  Save Up to{" "}
-                  <span className="text-gradient">85%</span> vs
-                  Western Countries
-                </h2>
-                <p className="subtitle max-w-2xl mx-auto">
-                  World-class care at a fraction of the price. See how Pune
-                  compares globally.
-                </p>
-                <div className="mt-6 flex items-center gap-2 justify-center">
-                  <span className="w-12 h-0.5 rounded-full bg-primary-500" />
-                  <span className="w-3 h-3 rounded-full bg-primary-500" />
-                  <span className="w-12 h-0.5 rounded-full bg-primary-500" />
-                </div>
-              </motion.div>
-
-              <div className="max-w-2xl mx-auto">
-                <motion.div
-                  className="rounded-2xl overflow-hidden border border-gray-200 shadow-sm"
-                  initial={{ opacity: 0, y: 30 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                >
-                  <div className="grid grid-cols-3 gap-4 px-6 py-4 bg-dark-950">
-                    <span className="text-xs font-semibold tracking-wider uppercase text-white">
-                      Country
-                    </span>
-                    <span className="text-xs font-semibold tracking-wider uppercase text-white text-center">
-                      Flag
-                    </span>
-                    <span className="text-xs font-semibold tracking-wider uppercase text-white text-right">
-                      Price
-                    </span>
-                  </div>
-
-                  {treatment.priceComparison.map(
-                    (item: PriceComparisonItem, i: number) => (
-                      <div
-                        key={i}
-                        className={`grid grid-cols-3 gap-4 px-6 py-5 items-center bg-white hover:bg-gray-50 transition-colors ${i !== treatment.priceComparison.length - 1
-                            ? "border-b border-gray-100"
-                            : ""
-                          }`}
-                      >
-                        <span className="text-sm font-semibold text-dark-900">
-                          {item.country}
-                        </span>
-                        <span className="text-2xl text-center">
-                          {item.flag}
-                        </span>
-                        <span className="text-sm font-bold text-primary-600 text-right">
-                          {item.price}
-                        </span>
-                      </div>
-                    )
-                  )}
-                </motion.div>
-
-                {/* Clinic price highlight */}
-                {treatment.clinicPrice && (
-                  <motion.div
-                    className="mt-6 p-6 bg-primary-gradient rounded-2xl text-white text-center shadow-primary"
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: 0.2 }}
-                  >
-                    <p className="text-sm font-semibold uppercase tracking-wider mb-2 text-white/70">
-                      At Zircon Dental, Wakad
-                    </p>
-                    <p className="text-4xl font-heading font-bold mb-1">
-                      {treatment.clinicPrice.inrRange}
-                    </p>
-                    <p className="text-white/60 text-xs">
-                      {treatment.clinicPrice.currency}{" "}
-                      {treatment.clinicPrice.min} –{" "}
-                      {treatment.clinicPrice.max} • Free consultation
-                      included
-                    </p>
-                  </motion.div>
-                )}
-              </div>
-            </div>
-          </section>
-        )}
-
-      {/* ========================================
-          BEFORE & AFTER CASES
-      ======================================== */}
-      {treatment.beforeAfterCases &&
-        treatment.beforeAfterCases.length > 0 && (
-          <section className="section-padding bg-white">
-            <div className="container-custom">
-              <motion.div
-                className="text-center mb-16"
-                variants={fadeInUp}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true }}
-              >
-                <span className="inline-flex items-center gap-2 text-sm font-semibold tracking-[0.25em] uppercase text-primary-500 mb-4">
-                  <span className="w-8 h-px bg-primary-500" />
-                  Real Results
-                  <span className="w-8 h-px bg-primary-500" />
-                </span>
-                <h2 className="heading-lg text-dark-900 mb-3">
-                  Before &{" "}
-                  <span className="text-gradient">After Cases</span>
-                </h2>
-                <div className="mt-6 flex items-center gap-2 justify-center">
-                  <span className="w-12 h-0.5 rounded-full bg-primary-500" />
-                  <span className="w-3 h-3 rounded-full bg-primary-500" />
-                  <span className="w-12 h-0.5 rounded-full bg-primary-500" />
-                </div>
-              </motion.div>
-
-              <motion.div
-                className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
-                variants={staggerContainer}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true }}
-              >
-                {treatment.beforeAfterCases.map(
-                  (
-                    item: { title: string; description: string },
-                    i: number
-                  ) => (
-                    <motion.div
-                      key={i}
-                      variants={staggerItem}
-                      className="p-6 bg-gray-50 rounded-2xl border border-gray-100 hover:border-primary-200 hover:shadow-premium transition-all duration-300"
-                    >
-                      <div className="w-10 h-10 rounded-xl bg-primary-gradient flex items-center justify-center mb-4 shadow-sm">
-                        <FiStar className="w-5 h-5 text-white" />
-                      </div>
-                      <h3 className="font-heading font-semibold text-dark-900 mb-2">
-                        {item.title}
-                      </h3>
-                      <p className="text-sm text-gray-500 leading-relaxed font-light">
-                        {item.description}
-                      </p>
-                    </motion.div>
-                  )
-                )}
-              </motion.div>
-            </div>
-          </section>
-        )}
 
       {/* ========================================
           WHY CHOOSE US
@@ -1157,7 +960,7 @@ export default function TreatmentDetailClient({
 
             <span className="inline-flex items-center gap-2 text-gold-400 text-sm font-semibold tracking-[0.25em] uppercase mb-6">
               <span className="w-8 h-px bg-gold-400" />
-              Free Consultation
+              Consultation
               <span className="w-8 h-px bg-gold-400" />
             </span>
 
@@ -1167,13 +970,12 @@ export default function TreatmentDetailClient({
             </h2>
 
             <p className="text-gray-400 mb-4 font-light text-lg max-w-xl mx-auto">
-              Book a free consultation and get a personalized treatment plan —
+              Book a consultation and get a personalized treatment plan —
               no obligation, no pressure.
             </p>
 
             <p className="text-gray-600 text-sm mb-10">
-              ✅ Free Consultation &nbsp;•&nbsp; ✅ No Obligation &nbsp;•&nbsp;
-              ✅ Same Day Appointments Available
+              ✅ Consultation &nbsp;•&nbsp; ✅ No Obligation &nbsp;•&nbsp;
             </p>
 
             <div className="flex flex-wrap justify-center gap-4 mb-10">
@@ -1183,7 +985,7 @@ export default function TreatmentDetailClient({
                 size="lg"
                 icon={<FiArrowRight />}
               >
-                Book Free Consultation
+                Book Consultation
               </GradientButton>
               <a
                 href={`tel:${SITE_CONFIG.phone}`}

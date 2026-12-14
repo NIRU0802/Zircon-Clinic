@@ -41,8 +41,8 @@ const VideoSection = () => {
           </h2>
 
           <p className="text-white/60 max-w-xl mx-auto mb-12 font-light">
-            Experience our world-class facility from the comfort of your home.
-            See why thousands of patients trust Zircon Dental.
+            View the clinic environment and learn about the services available
+            at Zircon Dental.
           </p>
 
           {/* Play Button */}

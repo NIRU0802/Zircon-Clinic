@@ -101,7 +101,7 @@ const HeroSection = () => {
             >
               <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
               <span className="text-xs text-white/80 font-medium tracking-wider uppercase">
-                #1 Rated Dental Clinic in Wakad, Pune
+                Zircon Dental & Implant Studio · Wakad, Pune
               </span>
             </motion.div>
 
@@ -122,9 +122,8 @@ const HeroSection = () => {
               variants={staggerItem}
               className="text-lg md:text-xl text-gray-300 leading-relaxed mb-10 max-w-xl font-light"
             >
-              From dental implants to complete smile makeovers — experience
-              precision-driven care at Pune&apos;s most trusted dental clinic.
-              Your journey to a healthier, brighter smile starts here.
+              Dental implants, smile design, root canal treatment and other
+              dental services at our Wakad, Pune clinic.
             </motion.p>
 
             {/* --- CTA Buttons --- */}
@@ -139,32 +138,11 @@ const HeroSection = () => {
                 size="lg"
                 icon={<FiArrowRight />}
               >
-                Book Free Consultation
+                Book Consultation
               </GradientButton>
 
             </motion.div>
 
-            {/* --- Stats Bar --- */}
-            <motion.div
-              variants={staggerItem}
-              className="flex flex-wrap gap-8 md:gap-12"
-            >
-              {[
-                { value: "10K+", label: "Happy Patients" },
-                { value: "10+", label: "Years Experience" },
-                { value: "5000+", label: "Implants Placed" },
-                { value: "99%", label: "Success Rate" },
-              ].map((stat, index) => (
-                <div key={index} className="text-left">
-                  <p className="text-3xl md:text-4xl font-heading font-bold text-white mb-1">
-                    {stat.value}
-                  </p>
-                  <p className="text-xs text-gray-400 uppercase tracking-wider">
-                    {stat.label}
-                  </p>
-                </div>
-              ))}
-            </motion.div>
           </motion.div>
         </div>
       </motion.div>

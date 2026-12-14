@@ -7,7 +7,6 @@ import { fadeInLeft, fadeInRight } from "@/utils/animations";
 import GradientButton from "@/components/ui/GradientButton";
 import {
   FiArrowRight,
-  FiAward,
   FiShield,
   FiHeart,
 } from "react-icons/fi";
@@ -24,14 +23,14 @@ const AboutSection = () => {
 
   const features = [
     {
-      icon: FiAward,
-      title: "Award Winning",
-      description: "Recognized for excellence in dental care",
+      icon: FiHeart,
+      title: "Patient-focused",
+      description: "Care planned around individual needs",
     },
     {
       icon: FiShield,
-      title: "FDA Approved",
-      description: "All treatments use certified materials",
+      title: "Treatment planning",
+      description: "Options discussed with your dental team",
     },
     {
       icon: FiHeart,
@@ -116,22 +115,19 @@ const AboutSection = () => {
             </span>
 
             <h2 className="heading-lg text-dark-900 mb-6">
-              Pune&apos;s Most Trusted{" "}
-              <span className="text-gradient">Dental Clinic</span> in Wakad
+              Dental Care{" "}
+              <span className="text-gradient">in Wakad</span>
             </h2>
 
             <p className="subtitle mb-6">
-              At Zircon Dental & Implant Studio, we combine cutting-edge
-              technology with artistic precision to deliver transformative
-              dental results that look naturally beautiful.
+              Zircon Dental & Implant Studio provides a range of dental
+              services in Wakad, Pune.
             </p>
 
             <p className="text-gray-500 leading-relaxed mb-8">
-              Located at Wakad, opposite Phoenix Mall Road, we have grown to
-              become one of the most trusted dental centres in
-              Pimpri-Chinchwad and greater Pune. With over 10,000 patients
-              treated and a 99% implant success rate, every smile we create
-              is a masterpiece.
+              Located opposite Phoenix Mall Road in Wakad, the clinic offers
+              dental implants, root canal treatment, orthodontics, cosmetic
+              dentistry and other dental services.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-10">

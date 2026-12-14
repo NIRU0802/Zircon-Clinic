@@ -16,38 +16,23 @@ export const childDentistry: TreatmentDetail = {
     heroImage: "/images/treatments/child-dentistry.png",
 
     tagline:
-        "Gentle, painless & child-friendly dental care for healthy growing smiles.",
+        "Gentle, with local anesthesia & child-friendly dental care for healthy growing smiles.",
 
     description:
         "Comprehensive child dentistry services for infants, children, and teenagers in a safe, friendly, and comfortable environment.",
 
     longDescription:
-        "Our Child Dentistry department provides complete dental care for infants, children, and teenagers. We focus on preventive dentistry, early diagnosis, painless treatments, and healthy oral development. From routine dental check-ups and fluoride treatments to tooth-coloured fillings, pulpotomy, space maintainers, emergency dental care, and minor oral surgical procedures, our experienced dentists ensure every child receives personalized care in a comfortable, child-friendly environment.",
-
-    successRate: "99%",
+        "Our Child Dentistry department provides complete dental care for infants, children, and teenagers. We focus on preventive dentistry, early diagnosis, with local anesthesia treatments, and healthy oral development. From routine dental check-ups and fluoride treatments to tooth-coloured fillings, pulpotomy, space maintainers, emergency dental care, and minor oral surgical procedures, our experienced dentists ensure every child receives personalized care in a comfortable, child-friendly environment.",
 
     badge: "Kids Friendly",
 
     metaTitle:
-        "Best Child Dentistry in Wakad, Pune | Kids Dental Clinic | Zircon Dental",
+        "Child Dentistry in Wakad, Pune | Zircon Dental",
 
     metaDescription:
         "Looking for Child Dentistry in Wakad, Pune? Zircon Dental provides gentle children's dental care including check-ups, fluoride treatment, fillings, pulpotomy, space maintainers & emergency dental care.",
 
-    heroStats: [
-        {
-            label: "Children Treated",
-            value: "1000+",
-        },
-        {
-            label: "Success Rate",
-            value: "99%",
-        },
-        {
-            label: "Care",
-            value: "Pain-Free",
-        },
-    ],
+    heroStats: [],
 
     showPriceComparison: false,
 
@@ -123,9 +108,9 @@ export const childDentistry: TreatmentDetail = {
             icon: "🧸",
         },
         {
-            title: "Painless Treatment",
+            title: "Treatment Planning",
             description:
-                "Gentle techniques and modern technology ensure a stress-free dental experience.",
+                "Care options are discussed with the child and parent or guardian before treatment.",
             icon: "😊",
         },
         {
@@ -176,7 +161,7 @@ export const childDentistry: TreatmentDetail = {
             features: [
                 "Professional fluoride application",
                 "Strengthens enamel",
-                "Quick & painless",
+                "Quick & with local anesthesia",
                 "Reduces cavity risk",
             ],
         },
@@ -222,7 +207,7 @@ export const childDentistry: TreatmentDetail = {
             bestFor: "Broken or knocked-out teeth",
             price: "Consultation Required",
             features: [
-                "Same-day appointment",
+                "Appointment timing discussed with the clinic",
                 "Pain management",
                 "Trauma care",
                 "Emergency treatment",
@@ -306,24 +291,7 @@ export const childDentistry: TreatmentDetail = {
         },
     ],
 
-    emiStarting: "Affordable treatment plans available",
-    beforeAfterCases: [
-        {
-            title: "Cavity-Free Smile",
-            description:
-                "Early cavities treated with tooth-colored fillings, restoring healthy teeth and confidence.",
-        },
-        {
-            title: "Pulpotomy Success",
-            description:
-                "Deeply decayed baby tooth saved with pulpotomy and a stainless steel crown.",
-        },
-        {
-            title: "Healthy Smile Journey",
-            description:
-                "Regular preventive dental visits helping children maintain healthy teeth as they grow.",
-        },
-    ],
+    beforeAfterCases: [],
 
     faqs: [
         {
@@ -363,8 +331,7 @@ export const childDentistry: TreatmentDetail = {
         },
     ],
 
-    whyChooseUs:
-        "Our pediatric dental team provides compassionate, child-focused care in a fun and welcoming environment. Using modern technology, painless techniques, and preventive dentistry, we help children build healthy smiles and positive dental experiences that last a lifetime.",
+    whyChooseUs: "Treatment options and information are discussed following clinical assessment.",
 
     duration: "20–90 minutes depending on treatment",
 

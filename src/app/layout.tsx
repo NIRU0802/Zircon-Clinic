@@ -65,7 +65,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Zircon Dental & Implant Studio in Wakad, Pune — dental implants, smile design, root canal, orthodontics & oral surgery. Free consultation. Call +91 75586 97707.",
+    "Zircon Dental & Implant Studio in Wakad, Pune — dental implants, smile design, root canal, orthodontics and oral surgery. Call +91 75586 97707.",
 
   keywords: [
     "dentist in wakad pune",
@@ -86,7 +86,6 @@ export const metadata: Metadata = {
     "oral surgery pune",
     "implantologist pune",
     "dr aakanksha lakde-anarase",
-    "same day teeth pune",
     "full mouth rehabilitation pune",
   ],
 
@@ -122,7 +121,7 @@ export const metadata: Metadata = {
     title: "Zircon Dental & Implant Studio | Dentist in Wakad, Pune",
 
     description:
-      "Dental implants, smile design & complete dental care at Wakad, Pune. Free consultation available.",
+      "Dental implants, smile design and dental care at Wakad, Pune.",
 
     images: [
       {
@@ -138,7 +137,7 @@ export const metadata: Metadata = {
     title: "Zircon Dental & Implant Studio | Dentist in Wakad, Pune",
 
     description:
-      "Dental implants & cosmetic dentistry in Wakad, Pune. Free consultation. Call +91 75586 97707.",
+      "Dental implants and cosmetic dentistry in Wakad, Pune. Call +91 75586 97707.",
 
     images: [DEFAULT_OG_IMAGE],
 

@@ -12,38 +12,24 @@ export const oralSurgery: TreatmentDetail = {
   heroImage:
     "https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=1920",
 
-  tagline: "Expert surgical care you can trust",
+  tagline: "Oral surgery options in Wakad, Pune",
 
   description:
-    "Wisdom teeth, jaw surgery, bone grafting, and complex extractions performed by experienced oral surgeons.",
+    "Oral surgery options include wisdom tooth procedures, bone grafting, and selected extractions.",
 
   longDescription:
-    "Our oral surgery department provides advanced surgical procedures using modern technology, CBCT imaging, minimally invasive techniques, and strict sterilization protocols for predictable outcomes and faster recovery.",
+    "Oral surgery options may include wisdom tooth procedures, bone grafting, and selected extractions. The recommended procedure and recovery expectations depend on clinical assessment.",
 
-  successRate: "99%",
-  badge: "Expert Oral Surgeons",
+  badge: "Oral Surgery",
 
   metaTitle: "Oral Surgery | Wisdom Tooth Removal | Zircon Dental",
 
   metaDescription:
-    "Advanced oral surgery including wisdom teeth removal, bone grafting, jaw surgery, and surgical extractions.",
+    "Information about oral surgery options at Zircon Dental in Wakad, Pune.",
 
-  heroStats: [
-    {
-      label: "Success",
-      value: "99%",
-    },
-    {
-      label: "Recovery",
-      value: "Fast",
-    },
-    {
-      label: "Experience",
-      value: "15+ Years",
-    },
-  ],
+  heroStats: [],
 
-  showPriceComparison: false,
+    showPriceComparison: false,
   priceComparison: [],
 
   clinicPrice: {
@@ -62,7 +48,7 @@ export const oralSurgery: TreatmentDetail = {
   whatIsIt: {
     title: "What is Oral Surgery?",
     description:
-      "Oral surgery includes procedures such as wisdom tooth removal, impacted tooth surgery, bone grafting, sinus lifts, cyst removal, and corrective jaw surgery performed by experienced specialists.",
+      "Oral surgery may include wisdom tooth procedures, impacted tooth surgery, bone grafting, sinus lifts, cyst removal, and selected corrective procedures, depending on clinical assessment.",
   },
 
   benefits: [
@@ -87,8 +73,8 @@ export const oralSurgery: TreatmentDetail = {
       icon: "⚡",
     },
     {
-      title: "High Success",
-      description: "Evidence-based surgical techniques.",
+      title: "Clinical Assessment",
+      description: "Procedure options are discussed after clinical assessment.",
       icon: "🏆",
     },
     {
@@ -120,7 +106,7 @@ export const oralSurgery: TreatmentDetail = {
       features: [
         "Bone augmentation",
         "Improved implant support",
-        "High success",
+        "Treatment Planning",
         "Modern graft materials",
       ],
     },
@@ -217,24 +203,13 @@ export const oralSurgery: TreatmentDetail = {
     },
   ],
 
-  emiStarting: "₹1,500/month",
-
-  beforeAfterCases: [
-    {
-      title: "Impacted Wisdom Tooth",
-      description: "Successful surgical removal with smooth recovery.",
-    },
-    {
-      title: "Bone Grafting",
-      description: "Jaw prepared successfully for implants.",
-    },
-  ],
+    beforeAfterCases: [],
 
   faqs: [
     {
       question: "Is oral surgery painful?",
       answer:
-        "No. Procedures are performed under local anesthesia or sedation, making treatment comfortable.",
+        "Local anesthesia or sedation may be considered depending on the procedure. Discuss expected discomfort and recovery with your dentist.",
     },
     {
       question: "How long is recovery?",
@@ -253,8 +228,7 @@ export const oralSurgery: TreatmentDetail = {
     },
   ],
 
-  whyChooseUs:
-    "Our experienced oral surgeons combine advanced technology with patient-focused care to deliver safe, comfortable, and predictable surgical outcomes.",
+  whyChooseUs: "Treatment options and information are discussed following clinical assessment.",
 
   duration: "30 Minutes – 2 Hours",
   recovery: "3–7 Days",

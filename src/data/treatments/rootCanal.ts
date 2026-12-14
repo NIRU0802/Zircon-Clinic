@@ -11,37 +11,22 @@ export const rootCanal: TreatmentDetail = {
     heroImage:
         "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?q=80&w=1920",
 
-    tagline: "Save your natural teeth painlessly",
+    tagline: "Root canal treatment in Wakad, Pune",
 
     description:
-        "Pain-free root canal treatment using advanced rotary endodontics and microscopic precision.",
+        "Root canal treatment is used to treat infection or damage inside a tooth. Treatment options depend on clinical assessment.",
 
     longDescription:
-        "Root canal treatment saves teeth that would otherwise need extraction due to infection or damage. Our endodontists use advanced rotary instruments and dental microscopes for exceptional precision. Modern root canal therapy has a success rate of over 95%.",
+        "Root canal treatment addresses infection or damage inside a tooth. Your dentist can discuss treatment options following an assessment.",
 
-    successRate: "95%+",
-
-    badge: "Pain-Free Treatment",
+    badge: "Root Canal Treatment",
 
     metaTitle: "Root Canal Treatment | Zircon Dental",
 
     metaDescription:
-        "Painless root canal treatment with advanced rotary endodontics. 95%+ success rate.",
+        "Root canal treatment at Zircon Dental & Implant Studio in Wakad, Pune.",
 
-    heroStats: [
-        {
-            label: "Pain-Free",
-            value: "100%",
-        },
-        {
-            label: "Success",
-            value: "95%+",
-        },
-        {
-            label: "Single Visit",
-            value: "Available",
-        },
-    ],
+    heroStats: [],
 
     showPriceComparison: false,
 
@@ -61,7 +46,7 @@ export const rootCanal: TreatmentDetail = {
     whatIsIt: {
         title: "What Is Root Canal Treatment?",
         description:
-            "Root canal treatment removes infected pulp tissue from inside your tooth, cleans and shapes the canals, and seals them to prevent future infection. This saves your natural tooth and eliminates pain. With modern technology, it's as comfortable as getting a filling.",
+            "Root canal treatment involves removing infected pulp tissue from inside a tooth, cleaning and shaping the canals, and sealing them. Your dentist can explain expected benefits and possible risks for your case.",
 
         parts: [
             {
@@ -85,18 +70,6 @@ export const rootCanal: TreatmentDetail = {
             description:
                 "Preserve your natural tooth instead of extraction.",
             icon: "🦷",
-        },
-        {
-            title: "Virtually Painless",
-            description:
-                "Modern anesthesia makes the procedure comfortable.",
-            icon: "💉",
-        },
-        {
-            title: "95%+ Success Rate",
-            description:
-                "Highly predictable and reliable results.",
-            icon: "📊",
         },
         {
             title: "Single Visit Option",
@@ -139,7 +112,7 @@ export const rootCanal: TreatmentDetail = {
                 "Thorough disinfection",
                 "Calcium hydroxide dressing",
                 "Microscope-assisted",
-                "Higher success in complex cases",
+                "Treatment options for complex cases",
             ],
         },
         {
@@ -180,7 +153,7 @@ export const rootCanal: TreatmentDetail = {
             title: "Anesthesia",
             duration: "5 minutes",
             description:
-                "Effective numbing for a completely pain-free experience.",
+                "Local anesthesia may be used to numb the area during treatment.",
         },
         {
             title: "Access & Cleaning",
@@ -221,7 +194,7 @@ export const rootCanal: TreatmentDetail = {
             features: [
                 "Root canal",
                 "Zirconia crown",
-                "2-year warranty",
+
             ],
         },
         {
@@ -231,23 +204,13 @@ export const rootCanal: TreatmentDetail = {
             features: [
                 "Microscope assisted",
                 "Complex cases",
-                "5-year warranty",
+
             ],
         },
     ],
 
-    emiStarting: "₹1,250/month",
+    beforeAfterCases: [],
 
-    beforeAfterCases: [
-        {
-            title: "Infected Molar",
-            description: "Saved with single visit RCT",
-        },
-        {
-            title: "Front Tooth Trauma",
-            description: "Root canal + ceramic crown",
-        },
-    ],
     faqs: [
         {
             question: "Is oral surgery painful?",
@@ -276,8 +239,7 @@ export const rootCanal: TreatmentDetail = {
         },
     ],
 
-    whyChooseUs:
-        "Our oral surgery team combines years of clinical expertise with advanced CBCT imaging, minimally invasive techniques, and strict sterilization protocols to deliver safe, comfortable, and predictable surgical outcomes. Every treatment plan is personalized to ensure faster healing and the best possible long-term results.",
+    whyChooseUs: "Treatment options and information are discussed following clinical assessment.",
 
     duration: "30 minutes – 2 hours",
     recovery: "3–7 days",

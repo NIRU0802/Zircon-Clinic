@@ -54,7 +54,7 @@ const CTASection = () => {
             transition={{ delay: 0.1 }}
           >
             Book Your{" "}
-            <span className="text-primary-400">Free Consultation</span>{" "}
+            <span className="text-primary-400">Consultation</span>{" "}
             at Wakad, Pune
           </motion.h2>
 
@@ -66,8 +66,7 @@ const CTASection = () => {
             transition={{ delay: 0.2 }}
           >
             Visit Zircon Dental & Implant Studio, opposite Phoenix Mall
-            Road. Expert consultation, transparent pricing, and a smile
-            you&apos;ll love — guaranteed.
+            Road, to discuss your dental care and treatment options.
           </motion.p>
 
           <motion.div
@@ -83,7 +82,7 @@ const CTASection = () => {
               size="lg"
               icon={<FiArrowRight />}
             >
-              Book Free Consultation
+              Book Consultation
             </GradientButton>
             <a
               href={`tel:${SITE_CONFIG.phone}`}

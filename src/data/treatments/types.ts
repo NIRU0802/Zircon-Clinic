@@ -37,7 +37,6 @@ export interface TreatmentFaq {
     type: string;
     priceINR: string;
     priceUSD: string;
-    warranty: string;
     tier: "budget" | "standard" | "premium";
   }
   
@@ -52,7 +51,6 @@ export interface TreatmentFaq {
     tagline: string;
     description: string;
     longDescription: string;
-    successRate: string;
    badge: string;
     metaTitle: string;
     metaDescription: string;
@@ -103,7 +101,6 @@ export interface TreatmentFaq {
   
     pricingPlans: TreatmentPlan[];
   
-    emiStarting: string;
   
     beforeAfterCases: {
       title: string;

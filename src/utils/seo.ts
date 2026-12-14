@@ -73,23 +73,15 @@ export const DOCTORS = [
     id: "dr-akansha-lakde",
     name: "Dr. Aakanksha Lakde-Anarase",
     jobTitle: "Dental Surgeon & Cosmetic Dentist",
-    description:
-      "Dental Surgeon and Cosmetic Dentist (MDS in Oral & Maxillofacial Surgery) with 5+ years of experience in dental implants, smile design and full mouth rehabilitation at Zircon Dental & Implant Studio, Wakad, Pune.",
-    credentials: [
-      "MDS - Oral & Maxillofacial Surgery",
-      "Fellow - International Congress of Oral Implantologists (ICOI)",
-    ],
+    description: "Dental surgeon and cosmetic dentist at Zircon Dental & Implant Studio, Wakad, Pune.",
+    credentials: [],
   },
   {
     id: "dr-manoj-anarase",
     name: "Dr. Manoj Kumar Anarase",
     jobTitle: "Chief Dental Surgeon & Head Dentist",
-    description:
-      "Chief Dental Surgeon and Head Dentist with 10+ years of experience in full mouth rehabilitation, dental implants and single-visit root canal treatment at Zircon Dental & Implant Studio, Wakad, Pune.",
-    credentials: [
-      "Bachelor of Dental Surgery (BDS)",
-      "Advanced Training in Full Mouth Rehabilitation",
-    ],
+    description: "Dental surgeon at Zircon Dental & Implant Studio, Wakad, Pune.",
+    credentials: [],
   },
 ] as const;
 
@@ -209,8 +201,6 @@ export function generateTreatmentSEO(
     `${lower} pimpri chinchwad`,
     `${lower} maharashtra`,
     `${lower} cost pune`,
-    `best ${lower} pune`,
-    `best ${lower} wakad`,
   ];
 
   const priceText = price ? ` Starting from ${price}.` : "";
@@ -245,7 +235,7 @@ export function generateDentistSchema() {
     email: SITE_CONFIG.email,
     priceRange: "₹₹",
     currenciesAccepted: "INR",
-    paymentAccepted: "Cash, Credit Card, Debit Card, UPI, Bank Transfer",
+    paymentAccepted: "Cash, Credit/Debit Cards, UPI and Bank Transfer",
 
     address: {
       "@type": "PostalAddress",

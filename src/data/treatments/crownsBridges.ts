@@ -21,28 +21,14 @@ export const crownsBridges: TreatmentDetail = {
     longDescription:
         "Dental crowns and bridges restore damaged, broken, or missing teeth with highly aesthetic and durable materials. Using CAD/CAM technology and premium ceramics, we create restorations that look, feel, and function like natural teeth.",
 
-    successRate: "97%",
-    badge: "Same-Day Options",
+    badge: "Treatment Options",
 
     metaTitle: "Dental Crowns & Bridges | Zircon Dental",
 
     metaDescription:
         "Premium zirconia, E-Max, and ceramic crowns and bridges with natural aesthetics and long-lasting durability.",
 
-    heroStats: [
-        {
-            label: "Durability",
-            value: "15+ Years",
-        },
-        {
-            label: "CAD/CAM",
-            value: "Digital",
-        },
-        {
-            label: "Natural",
-            value: "100%",
-        },
-    ],
+    heroStats: [],
 
     showPriceComparison: false,
     priceComparison: [],
@@ -115,7 +101,7 @@ export const crownsBridges: TreatmentDetail = {
                 "Premium zirconia",
                 "Metal-free",
                 "Natural appearance",
-                "10-year warranty",
+
             ],
         },
         {
@@ -223,25 +209,8 @@ export const crownsBridges: TreatmentDetail = {
         },
     ],
 
-    emiStarting: "₹800/month",
+    beforeAfterCases: [],
 
-    beforeAfterCases: [
-        {
-            title: "Broken Front Tooth",
-            description:
-                "Restored using a premium E-Max crown.",
-        },
-        {
-            title: "Multiple Missing Teeth",
-            description:
-                "Smile restored with a custom ceramic bridge.",
-        },
-        {
-            title: "Damaged Molar",
-            description:
-                "Strength restored using a zirconia crown.",
-        },
-    ],
     faqs: [
         {
             question: "Which crown material is best?",
@@ -251,12 +220,12 @@ export const crownsBridges: TreatmentDetail = {
         {
             question: "How long do crowns and bridges last?",
             answer:
-                "With proper oral hygiene and regular dental check-ups, high-quality crowns and bridges typically last between 10 and 15 years, and often much longer.",
+                "The lifespan of crowns and bridges varies by patient and depends on oral health, materials, and maintenance. Your dentist can discuss expectations for your case.",
         },
         {
             question: "Is getting a crown painful?",
             answer:
-                "No. The procedure is performed under local anesthesia, making it comfortable and virtually painless. Mild sensitivity may occur for a day or two afterward.",
+                "Local anesthesia may be used during the procedure. Mild sensitivity can occur afterward; your dentist can discuss what to expect.",
         },
         {
             question: "Can a bridge replace multiple missing teeth?",
@@ -270,8 +239,7 @@ export const crownsBridges: TreatmentDetail = {
         },
     ],
 
-    whyChooseUs:
-        "We combine advanced CAD/CAM technology, premium ceramic materials, and highly experienced restorative dentists to deliver crowns and bridges that fit precisely, look natural, and last for many years. Every restoration is digitally designed for superior comfort, aesthetics, and durability.",
+    whyChooseUs: "Treatment options and information are discussed following clinical assessment.",
 
     duration: "2 visits over 5-7 days",
 

@@ -11,39 +11,24 @@ export const advancedImplants: TreatmentDetail = {
   heroImage:
     "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=1920",
 
-  tagline: "Full mouth restoration in a single day",
+  tagline: "Full mouth implant treatment options",
 
   description:
     "Advanced full mouth rehabilitation with All-on-4, All-on-6, and zygomatic implants for complex cases.",
 
   longDescription:
-    "Advanced implant solutions are designed for patients who need full arch restoration or have complex dental situations including significant bone loss. Our All-on-4 and All-on-6 techniques allow us to restore an entire arch of teeth using just 4-6 strategically placed implants, often providing same-day teeth.",
-
-  successRate: "97%",
+    "Advanced implant solutions are designed for patients who need full arch restoration or have complex dental situations including significant bone loss. Our All-on-4 and All-on-6 techniques may be considered for selected cases following clinical assessment.",
 
   badge: "Advanced Solutions",
 
   metaTitle: "Advanced Dental Implants | All-on-4 | Zircon",
 
   metaDescription:
-    "Full mouth rehabilitation with All-on-4, All-on-6 implants. Same-day teeth available.",
+    "All-on-4 and All-on-6 implant treatment options. Suitability and timing depend on clinical assessment.",
 
-  heroStats: [
-    {
-      label: "Rating",
-      value: "4.9",
-    },
-    {
-      label: "Success",
-      value: "97%",
-    },
-    {
-      label: "Same Day",
-      value: "Teeth",
-    },
-  ],
+  heroStats: [],
 
-  showPriceComparison: true,
+    showPriceComparison: true,
 
   priceComparison: [
     {
@@ -110,7 +95,7 @@ export const advancedImplants: TreatmentDetail = {
   whatIsIt: {
     title: "What Are Advanced Implant Procedures?",
     description:
-      "Advanced implant procedures like All-on-4 and All-on-6 revolutionize full-mouth rehabilitation. Using strategically angled implants, we can restore an entire arch of teeth—even in patients with significant bone loss—often with same-day results.",
+      "Advanced implant procedures like All-on-4 and All-on-6 revolutionize full-mouth rehabilitation. Using strategically angled implants, we can restore an entire arch of teeth—even in patients with significant bone loss—often with treatment timing based on assessment.",
 
     parts: [
       {
@@ -123,14 +108,14 @@ export const advancedImplants: TreatmentDetail = {
       },
       {
         name: "Immediate Loading",
-        description: "Temporary teeth placed same day",
+        description: "Temporary teeth for selected cases",
       },
     ],
   },
 
   benefits: [
     {
-      title: "Same-Day Teeth",
+      title: "Immediate Load Implants",
       description:
         "Walk out with a complete smile on the day of surgery.",
       icon: "⚡",
@@ -176,9 +161,9 @@ export const advancedImplants: TreatmentDetail = {
       popular: true,
       features: [
         "4 implants per arch",
-        "Same-day temporary teeth",
+        "Temporary teeth for selected cases",
         "No bone grafting usually needed",
-        "Lifetime warranty",
+
       ],
     },
     {
@@ -251,7 +236,7 @@ export const advancedImplants: TreatmentDetail = {
         "Premium zirconia bridge crafted and fitted for your permanent smile.",
     },
     {
-      title: "Lifetime Care",
+      title: "Aftercare",
       duration: "Ongoing",
       description:
         "Annual checkups and maintenance to keep your smile perfect.",
@@ -265,8 +250,8 @@ export const advancedImplants: TreatmentDetail = {
       unit: "per arch",
       features: [
         "4 implants + bridge",
-        "Same-day teeth",
-        "3-year warranty",
+        "Temporary teeth for selected cases",
+
       ],
     },
     {
@@ -277,7 +262,7 @@ export const advancedImplants: TreatmentDetail = {
       features: [
         "6 implants + bridge",
         "Maximum stability",
-        "5-year warranty",
+
       ],
     },
     {
@@ -287,27 +272,12 @@ export const advancedImplants: TreatmentDetail = {
       features: [
         "Both arches restored",
         "Premium zirconia",
-        "Lifetime warranty",
+
       ],
     },
   ],
 
-  emiStarting: "₹8,500/month",
-
-  beforeAfterCases: [
-    {
-      title: "All-on-4 Restoration",
-      description: "Complete upper arch restoration",
-    },
-    {
-      title: "Full Mouth Rehab",
-      description: "Both arches with All-on-6",
-    },
-    {
-      title: "Zygomatic Case",
-      description: "Severe bone loss solution",
-    },
-  ],
+    beforeAfterCases: [],
 
   faqs: [
     {
@@ -318,7 +288,7 @@ export const advancedImplants: TreatmentDetail = {
     {
       question: "Can I get teeth the same day?",
       answer:
-        "Yes. Most patients receive fixed temporary teeth on the same day as surgery.",
+        "Yes. Most patients receive fixed temporary teeth on the based on clinical assessment.",
     },
     {
       question: "What if I have bone loss?",
@@ -337,8 +307,7 @@ export const advancedImplants: TreatmentDetail = {
     },
   ],
 
-  whyChooseUs:
-    "Our advanced implant team has performed hundreds of All-on-4 and full-mouth rehabilitation cases using 3D-guided surgery and premium implant systems.",
+  whyChooseUs: "Treatment options and information are discussed following clinical assessment.",
 
   duration: "Same-day teeth, final in 3–4 months",
 

@@ -14,12 +14,12 @@ import {
     {
       question: "Is implant surgery painful?",
       answer:
-        "No. Implant surgery is performed under local anesthesia and is generally more comfortable than most patients expect. Mild soreness for a few days is normal.",
+        "Implant surgery is performed under local anesthesia. Your dentist can discuss what to expect. Mild soreness for a few days is normal.",
     },
     {
       question: "How long do implants last?",
       answer:
-        "With proper oral hygiene and regular dental check-ups, implants can last decades and often a lifetime.",
+        "Implant lifespan varies by individual and depends on oral health and maintenance.",
     },
     {
       question: "Can diabetics get implants?",
@@ -88,7 +88,7 @@ import {
     price: "From ₹4,50,000",
     popular: true,
     features: [
-      "Same-day temporary teeth",
+      "Temporary teeth for selected cases",
       "Only 4 implants",
       "Fixed prosthesis",
       "Premium smile restoration",
@@ -113,7 +113,7 @@ import {
       popular: true,
       features: [
         "Premium implant system",
-        "Lifetime support",
+        "Follow-up care",
         "Digital planning",
       ],
     },

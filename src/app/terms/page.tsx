@@ -23,7 +23,7 @@ export default function TermsPage() {
           <h3 className="text-xl font-heading font-bold mb-3">Treatment Consent</h3>
           <p className="text-gray-600 mb-6 leading-relaxed">All treatments require informed consent. Our doctors explain the procedure, risks, and expected outcomes before proceeding. You may ask questions and refuse treatment at any time.</p>
           <h3 className="text-xl font-heading font-bold mb-3">Pricing</h3>
-          <p className="text-gray-600 leading-relaxed">All prices are indicative and may vary based on individual case complexity. Final pricing is provided after consultation. EMI options are subject to bank approval.</p>
+          <p className="text-gray-600 leading-relaxed">All prices are indicative and may vary based on individual case complexity. Final pricing is provided after consultation. We accept cash, credit/debit cards, UPI and bank transfers.</p>
         </div>
       </section>
     </Layout>

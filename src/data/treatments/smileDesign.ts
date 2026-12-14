@@ -21,7 +21,6 @@ export const smileDesign: TreatmentDetail = {
     longDescription:
         "Digital Smile Design (DSD) is a revolutionary approach that allows us to plan and preview your new smile before any treatment begins. Using advanced digital photography, facial analysis, and 3D software, we create a blueprint of your ideal smile.",
 
-    successRate: "99%",
     badge: "Preview Before You Commit",
 
     metaTitle: "Smile Design | Digital Smile Makeover | Zircon",
@@ -29,20 +28,7 @@ export const smileDesign: TreatmentDetail = {
     metaDescription:
         "Transform your smile with digital smile design. See your new smile before treatment begins.",
 
-    heroStats: [
-        {
-            label: "Satisfaction",
-            value: "99%",
-        },
-        {
-            label: "Preview",
-            value: "Before",
-        },
-        {
-            label: "Natural",
-            value: "Results",
-        },
-    ],
+    heroStats: [],
 
     showPriceComparison: false,
     priceComparison: [],
@@ -196,7 +182,7 @@ export const smileDesign: TreatmentDetail = {
             features: [
                 "Premium ceramics",
                 "Digital planning",
-                "10-year warranty",
+
             ],
         },
         {
@@ -211,25 +197,8 @@ export const smileDesign: TreatmentDetail = {
         },
     ],
 
-    emiStarting: "₹3,000/month",
+    beforeAfterCases: [],
 
-    beforeAfterCases: [
-        {
-            title: "Smile Makeover",
-            description:
-                "Complete smile transformation with porcelain veneers.",
-        },
-        {
-            title: "Gap Closure",
-            description:
-                "Natural-looking closure using composite bonding.",
-        },
-        {
-            title: "Discolored Teeth",
-            description:
-                "Bright smile achieved using veneers and whitening.",
-        },
-    ],
     faqs: [
         {
             question: "What is Digital Smile Design?",
@@ -249,7 +218,7 @@ export const smileDesign: TreatmentDetail = {
         {
             question: "Are veneers permanent?",
             answer:
-                "Porcelain veneers are a long-lasting cosmetic solution and can last 10–15 years or longer with proper care and regular dental check-ups.",
+                "The lifespan of porcelain veneers varies by patient and depends on several factors. Your dentist can discuss maintenance and expectations for your case.",
         },
         {
             question: "Will my new smile look natural?",
@@ -258,8 +227,7 @@ export const smileDesign: TreatmentDetail = {
         },
     ],
 
-    whyChooseUs:
-        "Our cosmetic dentistry team combines Digital Smile Design, premium ceramic materials, advanced photography, and artistic expertise to create beautiful, natural-looking smiles. Every treatment is personalized to complement your facial features while preserving maximum natural tooth structure.",
+    whyChooseUs: "Treatment options and information are discussed following clinical assessment.",
 
     duration: "1–3 Weeks",
     recovery: "Little to No Downtime",

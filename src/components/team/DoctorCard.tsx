@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 type Doctor = {
   name: string;
-  experience: string;
+  experience?: string;
   qualification: string;
   specialization: string;
   description: string;
@@ -55,23 +55,6 @@ export default function DoctorCard({
         />
 
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/10 to-transparent" />
-
-        {/* Experience */}
-        <div className="absolute left-6 top-6 rounded-xl bg-white/95 px-4 py-2 shadow-xl backdrop-blur">
-          <p
-            className={`text-2xl font-bold ${
-              accent === "gold"
-                ? "text-gold-600"
-                : "text-primary-600"
-            }`}
-          >
-            {doctor.experience}
-          </p>
-
-          <p className="text-[10px] font-semibold uppercase tracking-widest text-slate-500">
-            Experience
-          </p>
-        </div>
 
         {/* Bottom overlay */}
         <div className="absolute bottom-0 left-0 right-0 p-8">

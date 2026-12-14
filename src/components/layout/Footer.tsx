@@ -104,7 +104,7 @@ const Footer = () => {
               />
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed mb-6">
-              Pune&apos;s premier dental clinic at Wakad, offering world-class dental implants,
+              Dental clinic in Wakad, Pune, offering dental implants,
               cosmetic dentistry &amp; comprehensive dental care. Located opposite Phoenix Mall Road.
             </p>
             <div className="flex gap-3">

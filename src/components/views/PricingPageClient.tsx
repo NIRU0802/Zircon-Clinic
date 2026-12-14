@@ -42,12 +42,11 @@ const implantPlans = [
     badge: "Fastest Option",
     features: [
       "Titanium Implant Post",
-      "Same-Day Temporary Crown",
+      "Temporary crown subject to assessment",
       "3D CBCT Scan & Planning",
       "No Bone Grafting Wait",
       "Local Anesthesia",
       "Final Crown in 2 Days",
-      "Min 5 Year Warranty",
     ],
     color: "from-gold-500 to-amber-500",
   },
@@ -67,7 +66,6 @@ const implantPlans = [
       "Digital X-Ray & Planning",
       "Local Anesthesia",
       "2 Follow-up Visits",
-      "Min 5 Year Warranty",
     ],
     color: "from-blue-500 to-cyan-500",
   },
@@ -85,11 +83,9 @@ const implantPlans = [
       "Full Arch Prosthesis",
       "3D CBCT Scan & Planning",
       "Surgical Guide (Digital)",
-      "Temporary Teeth Same Day",
+      "Temporary teeth may be considered for selected cases",
       "Final Zirconia Bridge",
       "5 Follow-up Visits",
-      "Min 5 Year Warranty",
-      "Free Annual Checkup",
     ],
     color: "from-primary-500 to-pink-500",
   },
@@ -107,12 +103,9 @@ const implantPlans = [
       "8-12 Titanium Implants",
       "3D CBCT Scan & Planning",
       "Surgical Guide (Digital)",
-      "Temporary Teeth Same Day",
+      "Temporary teeth may be considered for selected cases",
       "Final Zirconia Bridges",
       "8 Follow-up Visits",
-      "5 Year Warranty",
-      "Free Annual Checkups",
-      "VIP Aftercare Package",
     ],
     color: "from-dark-700 to-dark-900",
   },
@@ -200,45 +193,13 @@ const treatmentCategories = [
   },
 ];
 
-// ===== GLOBAL COMPARISON =====
-const globalComparison = [
-  {
-    country: "USA",
-    flag: "🇺🇸",
-    implant: "$3,000 – $5,000",
-    crown: "$800 – $1,500",
-    rct: "$500 – $1,000",
-  },
-  {
-    country: "UK",
-    flag: "🇬🇧",
-    implant: "$2,000 – $4,500",
-    crown: "$600 – $1,200",
-    rct: "$400 – $800",
-  },
-  {
-    country: "Australia",
-    flag: "🇦🇺",
-    implant: "$2,000 – $4,000",
-    crown: "$700 – $1,300",
-    rct: "$500 – $900",
-  },
-  {
-    country: "India (Avg)",
-    flag: "🇮🇳",
-    implant: "$450 – $700",
-    crown: "$100 – $250",
-    rct: "$60 – $120",
-  },
-];
-
 // ===== IMMEDIATE IMPLANT TIMELINE =====
 const immediateTimeline = [
   {
     step: "Day 1",
     title: "Extraction & Implant Placement",
     description:
-      "The damaged tooth is carefully removed, and the dental implant is placed during the same appointment for a seamless treatment experience.",
+      "Treatment sequencing and timing depend on clinical assessment.",
   },
   {
     step: "Day 2",
@@ -248,9 +209,9 @@ const immediateTimeline = [
   },
   {
     step: "Day 3",
-    title: "Permanent Prosthesis Delivered",
+    title: "Next treatment stage",
     description:
-      "Walk out on the third day with your custom-designed permanent prosthesis, restoring your smile with a natural look and confident function.",
+      "The timing of the final prosthesis depends on the individual treatment plan.",
   },
 ];
 
@@ -258,22 +219,22 @@ const traditionalVsImmediate = [
   {
     label: "Waiting time before a tooth is placed",
     traditional: "3-6 months",
-    immediate: "3 Day",
+    immediate: "Varies",
   },
   {
     label: "Number of surgical visits",
     traditional: "2 separate surgeries",
-    immediate: "3 Visit",
+    immediate: "As planned",
   },
   {
     label: "Time without a visible tooth",
     traditional: "Weeks to months",
-    immediate: "42 Hours",
+    immediate: "Case dependent",
   },
   {
     label: "Total treatment visits",
     traditional: "6-8 visits",
-    immediate: "3 Visits",
+    immediate: "As planned",
   },
 ];
 
@@ -311,7 +272,7 @@ export default function PricingPage() {
           >
             <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
             <span className="text-xs text-white/80 font-medium tracking-wider uppercase">
-              Updated for 2026 • No Hidden Costs
+              Pricing information
             </span>
           </motion.div>
 
@@ -341,9 +302,8 @@ export default function PricingPage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
           >
-            Quality dental care at honest prices. Free consultation included.
-            0% EMI available. All prices include procedure, materials &
-            follow-up visits.
+            Treatment prices and options are listed below.
+            All prices are indicative; final treatment and pricing are discussed after assessment.
           </motion.p>
 
           {/* Trust Badges */}
@@ -372,8 +332,8 @@ export default function PricingPage() {
               },
               {
                 icon: "💳",
-                value: "0%",
-                label: "EMI Available",
+                value: "UPI",
+                label: "Payment Option",
                 border: "border-gold-500/20",
                 bg: "bg-gold-500/5",
                 text: "text-gold-400",
@@ -458,45 +418,11 @@ export default function PricingPage() {
 
               <h2 className="heading-lg text-white mb-4">
                 Immediate Load{" "}
-                <span className="text-gradient">Implants (3 Days)</span>
+                <span className="text-gradient">Implants</span>
               </h2>
               <p className="text-gray-400 leading-relaxed text-lg mb-8 font-light max-w-xl">
-                Lost a tooth? Don&apos;t wait months for a new one. With
-                Immediate Load Implants, we place the implant and fit a
-                temporary crown in a single visit — so you leave with a full
-                smile the same day.
+                Immediate load implant options may be considered for selected cases after clinical assessment.
               </p>
-
-              {/* Mini Stats */}
-              <div className="grid grid-cols-3 gap-4 mb-8">
-                <div className="p-4 bg-white/5 border border-white/10 rounded-xl text-center">
-                  <FiClock className="w-5 h-5 text-gold-400 mx-auto mb-2" />
-                  <p className="text-white font-heading font-bold text-lg">
-                    3 Visit
-                  </p>
-                  <p className="text-gray-500 text-[10px] uppercase tracking-wider">
-                    Surgery + Crown
-                  </p>
-                </div>
-                <div className="p-4 bg-white/5 border border-white/10 rounded-xl text-center">
-                  <FiCalendar className="w-5 h-5 text-gold-400 mx-auto mb-2" />
-                  <p className="text-white font-heading font-bold text-lg">
-                    3 Day
-                  </p>
-                  <p className="text-gray-500 text-[10px] uppercase tracking-wider">
-                    Walk Out Smiling
-                  </p>
-                </div>
-                <div className="p-4 bg-white/5 border border-white/10 rounded-xl text-center">
-                  <FiHeart className="w-5 h-5 text-gold-400 mx-auto mb-2" />
-                  <p className="text-white font-heading font-bold text-lg">
-                    Min 5 Year
-                  </p>
-                  <p className="text-gray-500 text-[10px] uppercase tracking-wider">
-                    Warranty
-                  </p>
-                </div>
-              </div>
 
               <div className="flex flex-wrap items-center gap-4">
                 <GradientButton
@@ -664,8 +590,7 @@ export default function PricingPage() {
               <span className="text-gold-600">(2026)</span>
             </h2>
             <p className="text-sm text-gray-400 mb-4">
-              Transparent pricing with no hidden costs. All prices include
-              consultation, procedure, and follow-up visits.
+              Prices are indicative and may vary by individual treatment plan.
             </p>
 
             {/* Price highlight bar */}
@@ -690,15 +615,6 @@ export default function PricingPage() {
                 </div>
               </div>
               <div className="w-px h-8 bg-gray-200" />
-              <div className="flex items-center gap-2">
-                <span className="text-lg">💳</span>
-                <div className="text-left">
-                  <p className="text-xs text-gray-400">EMI from</p>
-                  <p className="text-lg font-heading font-bold text-green-600">
-                    ₹2,083/mo
-                  </p>
-                </div>
-              </div>
             </div>
 
             <div className="mt-6 flex items-center gap-2 justify-center">
@@ -782,13 +698,6 @@ export default function PricingPage() {
                         {plan.price}
                       </span>
                     </div>
-                    <p className="text-xs text-gray-400 mt-2">
-                      EMI from ₹
-                      {Math.round(
-                        parseInt(plan.price.replace(/,/g, "")) / 12
-                      ).toLocaleString("en-IN")}
-                      /month
-                    </p>
                   </div>
 
                   <div className="h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent mb-8" />
@@ -819,21 +728,6 @@ export default function PricingPage() {
             ))}
           </motion.div>
 
-          {/* EMI Note */}
-          <motion.div
-            className="text-center mt-10"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
-            <div className="inline-flex items-center gap-3 px-6 py-3 bg-green-50 rounded-full border border-green-200">
-              <span className="text-lg">💳</span>
-              <p className="text-sm text-green-800">
-                <strong>EMI Plans Available</strong> — Starting from
-                ₹2,083/month with <strong>0% interest</strong> on select plans
-              </p>
-            </div>
-          </motion.div>
         </div>
       </section>
 
@@ -937,7 +831,7 @@ export default function PricingPage() {
               <p className="text-xs text-gray-600 text-center">
                 💡 <strong>Note:</strong> Prices may vary based on case
                 complexity. Final pricing after consultation.{" "}
-                <strong>0% EMI available</strong> on treatments above ₹20,000.
+
               </p>
             </div>
           </div>
@@ -950,196 +844,7 @@ export default function PricingPage() {
       <BrandComparisonTable items={brandPriceList} />
 
       {/* ========================================
-          GLOBAL PRICE COMPARISON
-      ======================================== */}
-      <section className="section-padding bg-white">
-        <div className="container-custom">
-          <motion.div
-            className="text-center mb-16"
-            variants={fadeInUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-          >
-            <span className="inline-flex items-center gap-2 text-sm font-semibold tracking-[0.25em] uppercase text-primary-500 mb-4">
-              <span className="w-8 h-px bg-primary-500" />
-              Why Choose Pune
-              <span className="w-8 h-px bg-primary-500" />
-            </span>
-            <h2 className="heading-lg text-dark-900 mb-3">
-              Save Up to <span className="text-gradient">85%</span> on Dental
-              Treatments
-            </h2>
-            <p className="subtitle max-w-2xl mx-auto">
-              World-class dental care at a fraction of Western prices. See how
-              Pune compares globally.
-            </p>
-            <div className="mt-6 flex items-center gap-2 justify-center">
-              <span className="w-12 h-0.5 rounded-full bg-primary-500" />
-              <span className="w-3 h-3 rounded-full bg-primary-500" />
-              <span className="w-12 h-0.5 rounded-full bg-primary-500" />
-            </div>
-          </motion.div>
-
-          <div className="max-w-4xl mx-auto">
-            {/* Comparison Table */}
-            <motion.div
-              className="rounded-2xl overflow-hidden border border-gray-200 shadow-sm"
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-            >
-              <div className="grid grid-cols-4 gap-2 sm:gap-4 px-4 sm:px-6 py-4 bg-dark-950">
-                <span className="text-[10px] sm:text-xs font-semibold tracking-wider uppercase text-white">
-                  Country
-                </span>
-                <span className="text-[10px] sm:text-xs font-semibold tracking-wider uppercase text-white text-center">
-                  Implant
-                </span>
-                <span className="text-[10px] sm:text-xs font-semibold tracking-wider uppercase text-white text-center">
-                  Crown
-                </span>
-                <span className="text-[10px] sm:text-xs font-semibold tracking-wider uppercase text-white text-center">
-                  Root Canal
-                </span>
-              </div>
-
-              {globalComparison.map((item, i) => (
-                <div
-                  key={i}
-                  className={`grid grid-cols-4 gap-2 sm:gap-4 px-4 sm:px-6 py-5 items-center bg-white hover:bg-gray-50 transition-colors ${i !== globalComparison.length - 1
-                      ? "border-b border-gray-100"
-                      : ""
-                    }`}
-                >
-                  <div className="flex items-center gap-2">
-                    <span className="text-lg sm:text-2xl">{item.flag}</span>
-                    <span className="text-xs sm:text-sm font-semibold text-dark-900">
-                      {item.country}
-                    </span>
-                  </div>
-                  <span className="text-[10px] sm:text-sm text-gray-600 text-center font-medium">
-                    {item.implant}
-                  </span>
-                  <span className="text-[10px] sm:text-sm text-gray-600 text-center font-medium">
-                    {item.crown}
-                  </span>
-                  <span className="text-[10px] sm:text-sm text-gray-600 text-center font-medium">
-                    {item.rct}
-                  </span>
-                </div>
-              ))}
-            </motion.div>
-
-            {/* Zircon Dental Banner */}
-            <motion.div
-              className="mt-10 rounded-2xl shadow-premium"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
-            >
-              <div className="bg-dark-950 rounded-t-2xl py-4 px-6">
-                <div className="flex items-center justify-center gap-3">
-                  <div className="w-8 h-8 rounded-lg bg-primary-gradient flex items-center justify-center flex-shrink-0">
-                    <span className="text-sm">🦷</span>
-                  </div>
-                  <div className="text-center">
-                    <h3 className="text-base sm:text-lg font-heading font-bold text-white">
-                      Zircon Dental & Implant Studio
-                    </h3>
-                    <p className="text-gold-400 text-[10px] sm:text-xs tracking-[0.2em] uppercase">
-                      Wakad, Pune — Prices for 2026
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-gradient-to-br from-primary-600 via-primary-500 to-pink-500 rounded-b-2xl p-6 sm:p-10">
-                <div className="grid grid-cols-3 gap-3 sm:gap-6">
-                  {[
-                    {
-                      label: "Implant",
-                      usd: "$300 – $800",
-                      inr: "₹25,000 – ₹66,000",
-                      icon: "🦷",
-                    },
-                    {
-                      label: "Crown",
-                      usd: "$60 – $240",
-                      inr: "₹5,000 – ₹20,000",
-                      icon: "👑",
-                    },
-                    {
-                      label: "Root Canal",
-                      usd: "$60 – $180",
-                      inr: "₹5,000 – ₹15,000",
-                      icon: "🔬",
-                    },
-                  ].map((item, i) => (
-                    <div
-                      key={i}
-                      className="text-center p-3 sm:p-5 bg-white/10 backdrop-blur-sm rounded-xl border border-white/20 hover:bg-white/20 transition-colors"
-                    >
-                      <span className="text-2xl sm:text-3xl block mb-2">
-                        {item.icon}
-                      </span>
-                      <p className="text-lg sm:text-2xl md:text-3xl font-heading font-bold text-white mb-1">
-                        {item.usd}
-                      </p>
-                      <p className="text-white text-xs sm:text-sm font-semibold mb-1">
-                        {item.label}
-                      </p>
-                      <p className="text-white/50 text-[10px] sm:text-xs">
-                        {item.inr}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="h-px bg-white/10 my-6" />
-
-                <div className="text-center">
-                  <div className="inline-flex items-center gap-2 px-5 py-2.5 bg-white/10 backdrop-blur-sm rounded-full border border-white/20 mb-3">
-                    <span className="text-xl">💰</span>
-                    <p className="text-sm sm:text-base font-bold text-white">
-                      Save up to{" "}
-                      <span className="text-gold-300 text-lg sm:text-2xl">
-                        85%
-                      </span>{" "}
-                      compared to Western countries
-                    </p>
-                  </div>
-                  <p className="text-white/40 text-[10px] sm:text-xs">
-                    (1 USD ≈ 83 INR) • Prices are indicative • Free
-                    consultation to get accurate estimate
-                  </p>
-                </div>
-              </div>
-            </motion.div>
-
-            <motion.div
-              className="text-center mt-10"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.3 }}
-            >
-              <GradientButton
-                href="/contact"
-                variant="primary"
-                size="lg"
-                icon={<FiArrowRight />}
-              >
-                Get Free Quote
-              </GradientButton>
-            </motion.div>
-          </div>
-        </div>
-      </section>
-
-      {/* ========================================
-          EMI & PAYMENT OPTIONS
+          PAYMENT METHODS
       ======================================== */}
       <section className="py-24 bg-dark-950 relative overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
@@ -1147,143 +852,15 @@ export default function PricingPage() {
           <div className="blur-blob w-[300px] h-[300px] bg-gold-500/5 bottom-0 left-0" />
         </div>
         <div className="container-custom relative">
-          <motion.div
-            className="text-center mb-16"
-            variants={fadeInUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-          >
-            <span className="inline-flex items-center gap-2 text-sm font-semibold tracking-[0.25em] uppercase text-gold-400 mb-4">
-              <span className="w-8 h-px bg-gold-400" />
-              Flexible Payments
-              <span className="w-8 h-px bg-gold-400" />
-            </span>
-            <h2 className="heading-lg text-white mb-3">
-              0% EMI{" "}
-              <span className="text-gold-400">Available</span> on All
-              Treatments
-            </h2>
-            <p className="text-gray-400 max-w-2xl mx-auto font-light">
-              Don&apos;t let cost be a barrier to your perfect smile. Pay in
-              easy monthly installments with 0% interest through India&apos;s
-              leading banks.
-            </p>
-            <div className="mt-6 flex items-center gap-2 justify-center">
-              <span className="w-12 h-0.5 rounded-full bg-gold-500" />
-              <span className="w-3 h-3 rounded-full bg-gold-500" />
-              <span className="w-12 h-0.5 rounded-full bg-gold-500" />
-            </div>
+          <motion.div className="text-center mb-12" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
+            <span className="inline-flex items-center gap-2 text-sm font-semibold tracking-[0.25em] uppercase text-gold-400 mb-4">Payment Methods</span>
+            <h2 className="heading-lg text-white mb-3">Ways to <span className="text-gold-400">Pay</span></h2>
+            <p className="text-gray-400 max-w-2xl mx-auto font-light">We accept cash, credit/debit cards, UPI and bank transfers.</p>
           </motion.div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            {/* Left */}
-            <motion.div
-              variants={fadeInLeft}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-            >
-              <div className="grid grid-cols-2 gap-4 mb-8">
-                {[
-                  { label: "Starting EMI", value: "₹2,500/mo", icon: "💰" },
-                  { label: "Tenure", value: "3-24 months", icon: "📅" },
-                  { label: "Interest", value: "0% on select", icon: "✅" },
-                  { label: "Processing", value: "Minimal", icon: "⚡" },
-                ].map((item, i) => (
-                  <div
-                    key={i}
-                    className="p-5 bg-white/5 border border-white/10 rounded-xl hover:bg-white/10 transition-colors"
-                  >
-                    <span className="text-2xl block mb-2">{item.icon}</span>
-                    <p className="text-xl font-heading font-bold text-white">
-                      {item.value}
-                    </p>
-                    <p className="text-xs text-gray-500 mt-1">{item.label}</p>
-                  </div>
-                ))}
-              </div>
-
-              <h4 className="text-sm font-semibold text-white mb-3 uppercase tracking-wider">
-                Banking Partners
-              </h4>
-              <div className="flex flex-wrap gap-3">
-                {[
-                  "HDFC Bank",
-                  "ICICI Bank",
-                  "SBI",
-                  "Bajaj Finserv",
-                  "Axis Bank",
-                  "Kotak",
-                ].map((bank) => (
-                  <span
-                    key={bank}
-                    className="px-4 py-2 bg-white/5 border border-white/10 rounded-lg text-xs text-gray-300 font-medium"
-                  >
-                    {bank}
-                  </span>
-                ))}
-              </div>
-            </motion.div>
-
-            {/* Right — EMI Calculator */}
-            <motion.div
-              variants={fadeInRight}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-            >
-              <div className="bg-white/5 border border-white/10 rounded-2xl p-8">
-                <h3 className="text-xl font-heading font-bold text-white mb-2">
-                  💡 EMI Calculator
-                </h3>
-                <p className="text-xs text-gray-500 mb-6">
-                  Example monthly payments (12-month tenure)
-                </p>
-
-                <div className="space-y-3">
-                  {[
-                    {
-                      treatment: "Immediate Implant (₹35K)",
-                      emi: "₹2,917",
-                    },
-                    { treatment: "Single Implant (₹25K)", emi: "₹2,083" },
-                    { treatment: "Zirconia Crown (₹15K)", emi: "₹1,250" },
-                    { treatment: "Clear Aligners (₹1L)", emi: "₹8,333" },
-                    { treatment: "All-on-4 (₹4.5L)", emi: "₹37,500" },
-                    { treatment: "Smile Design (₹1.5L)", emi: "₹12,500" },
-                  ].map((item, i) => (
-                    <div
-                      key={i}
-                      className="flex items-center justify-between p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-colors"
-                    >
-                      <span className="text-sm text-gray-300">
-                        {item.treatment}
-                      </span>
-                      <span className="text-sm font-bold text-gold-400">
-                        {item.emi}/mo
-                      </span>
-                    </div>
-                  ))}
-                </div>
-
-                <p className="text-[10px] text-gray-600 mt-4">
-                  *Based on 12-month tenure. 0% interest on select plans.
-                  Actual EMI may vary based on bank and tenure.
-                </p>
-
-                <div className="mt-6">
-                  <GradientButton
-                    href="/contact"
-                    variant="gold"
-                    className="w-full justify-center"
-                    icon={<FiArrowRight />}
-                  >
-                    Get Custom EMI Plan
-                  </GradientButton>
-                </div>
-              </div>
-            </motion.div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+            {["Cash", "Credit/Debit Cards", "UPI", "Bank Transfer"].map((method) => (
+              <div key={method} className="p-6 bg-white/5 border border-white/10 rounded-xl text-center text-white font-medium">{method}</div>
+            ))}
           </div>
         </div>
       </section>
@@ -1310,8 +887,7 @@ export default function PricingPage() {
               <span className="text-gradient">Pricing & Payments</span>
             </h2>
             <p className="subtitle max-w-2xl mx-auto">
-              Everything you need to know about costs, EMI options, insurance,
-              and payment methods at Zircon Dental.
+              Questions about treatment costs and payment methods at Zircon Dental.
             </p>
             <div className="mt-6 flex items-center gap-2 justify-center">
               <span className="w-12 h-0.5 rounded-full bg-primary-500" />
@@ -1404,7 +980,7 @@ export default function PricingPage() {
 
             <span className="inline-flex items-center gap-2 text-gold-400 text-sm font-semibold tracking-[0.25em] uppercase mb-6">
               <span className="w-8 h-px bg-gold-400" />
-              Free Consultation
+              Consultation
               <span className="w-8 h-px bg-gold-400" />
             </span>
 
@@ -1415,14 +991,14 @@ export default function PricingPage() {
             </h2>
 
             <p className="text-gray-400 mb-4 font-light text-lg max-w-xl mx-auto">
-              Every smile is unique. Book a free consultation to get an
+              Every smile is unique. Book a consultation to get an
               accurate, personalized cost estimate — no obligation, no
               pressure.
             </p>
 
             <p className="text-gray-600 text-sm mb-10">
-              ✅ Free Consultation &nbsp;•&nbsp; ✅ No Obligation &nbsp;•&nbsp;
-              ✅ Same Day Appointment Available
+              ✅ Consultation &nbsp;•&nbsp; ✅ No Obligation &nbsp;•&nbsp;
+
             </p>
 
             <div className="flex flex-wrap justify-center gap-4 mb-10">
@@ -1432,7 +1008,7 @@ export default function PricingPage() {
                 size="lg"
                 icon={<FiArrowRight />}
               >
-                Book Free Consultation
+                Book Consultation
               </GradientButton>
               <a
                 href={`tel:${SITE_CONFIG.phone}`}

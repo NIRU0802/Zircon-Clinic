@@ -357,7 +357,7 @@ export default function ContactPage() {
                 </p>
 
                 <p className="text-xs text-gray-400 mt-1">
-                  Instant Response
+                  Contact us on WhatsApp
                 </p>
               </div>
             </motion.a>
@@ -429,7 +429,7 @@ export default function ContactPage() {
             badge="Book Appointment"
             subtitle="Schedule Your Visit"
             title='Schedule Your <span class="text-gradient">Visit</span> Today'
-            description="Fill out the form below and our team will get back to you within 2 hours."
+            description="Fill out the form below to send an appointment enquiry to our clinic team."
           />
 
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14">
@@ -1263,7 +1263,7 @@ export default function ContactPage() {
                 </motion.button>
 
                 <p className="text-xs text-gray-400">
-                  Free Consultation • We&apos;ll confirm within
+                  Consultation • We&apos;ll confirm within
                   2 hours • No obligation
                 </p>
               </form>

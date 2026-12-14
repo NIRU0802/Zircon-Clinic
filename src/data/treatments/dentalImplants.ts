@@ -12,31 +12,16 @@ export const dentalImplants: TreatmentDetail = {
         "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=1920",
     tagline: "Confident smile with dental implants",
     description:
-        "Best Dental Implants — Restore Your Smile with permanent, natural-looking dental implants.",
+        "Dental Implants — Restore Your Smile with permanent, natural-looking dental implants.",
     longDescription:
-        "Dental implants are the gold standard for tooth replacement, providing a permanent solution that mimics the natural structure of your teeth. At Zircon Dental, we've placed thousands of implants with a 99% success rate. A dental implant consists of three parts: a titanium post that's surgically placed into your jawbone, an abutment that connects the post to your new tooth, and a custom-crafted crown that looks and functions like your natural tooth. Unlike dentures or bridges, implants replace the entire tooth root, stimulating your jawbone and preventing the bone loss that typically occurs with missing teeth.",
+        "Dental implants are one option for replacing missing teeth. At Zircon Dental, the treatment uses three parts: a titanium post that's surgically placed into your jawbone, an abutment that connects the post to your new tooth, and a custom-crafted crown that looks and functions like your natural tooth. Unlike dentures or bridges, implants replace the entire tooth root, stimulating your jawbone and preventing the bone loss that typically occurs with missing teeth.",
 
-    successRate: "99%",
-    badge: "#1 Implant Centre",
+    badge: "Dental Implant Care",
 
-    metaTitle: "Best Dental Implants | Zircon Dental",
-    metaDescription:
-        "Get world-class dental implants starting at ₹25,000 with 99% success rate, lifetime warranty, and 0% EMI options.",
+    metaTitle: "Dental Implants | Zircon Dental",
+    metaDescription: "Dental implant treatment options and pricing at Zircon Dental & Implant Studio in Wakad, Pune.",
 
-    heroStats: [
-        {
-            label: "Rating",
-            value: "4.9",
-        },
-        {
-            label: "Success",
-            value: "99%",
-        },
-        {
-            label: "Years Exp.",
-            value: "15+",
-        },
-    ],
+    heroStats: [],
 
     showPriceComparison: true,
 
@@ -78,7 +63,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Economy",
             priceINR: "₹8,000",
             priceUSD: "$87",
-            warranty: "5 Years",
+
             tier: "budget",
         },
         {
@@ -86,7 +71,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Economy",
             priceINR: "₹9,500",
             priceUSD: "$103",
-            warranty: "5 Years",
+
             tier: "budget",
         },
         {
@@ -94,7 +79,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Economy",
             priceINR: "₹10,000",
             priceUSD: "$108",
-            warranty: "5 Years",
+
             tier: "budget",
         },
         {
@@ -102,7 +87,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Economy",
             priceINR: "₹12,000",
             priceUSD: "$130",
-            warranty: "7 Years",
+
             tier: "budget",
         },
         {
@@ -110,7 +95,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Economy",
             priceINR: "₹12,000",
             priceUSD: "$130",
-            warranty: "7 Years",
+
             tier: "budget",
         },
         {
@@ -118,7 +103,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Value",
             priceINR: "₹15,000",
             priceUSD: "$163",
-            warranty: "8 Years",
+
             tier: "budget",
         },
         {
@@ -126,7 +111,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Value",
             priceINR: "₹15,000",
             priceUSD: "$163",
-            warranty: "8 Years",
+
             tier: "budget",
         },
         {
@@ -134,7 +119,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Value",
             priceINR: "₹18,000",
             priceUSD: "$195",
-            warranty: "8 Years",
+
             tier: "budget",
         },
         {
@@ -142,7 +127,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Premium Budget",
             priceINR: "₹20,000",
             priceUSD: "$217",
-            warranty: "10 Years",
+
             tier: "budget",
         },
         {
@@ -150,7 +135,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Premium Budget",
             priceINR: "₹22,000",
             priceUSD: "$238",
-            warranty: "10 Years",
+
             tier: "budget",
         },
         {
@@ -158,7 +143,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Premium Value",
             priceINR: "₹25,000",
             priceUSD: "$271",
-            warranty: "10 Years",
+
             tier: "standard",
         },
         {
@@ -166,7 +151,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Premium Value",
             priceINR: "₹32,000",
             priceUSD: "$347",
-            warranty: "10 Years",
+
             tier: "standard",
         },
         {
@@ -174,7 +159,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Premium",
             priceINR: "₹35,000",
             priceUSD: "$379",
-            warranty: "15 Years",
+
             tier: "standard",
         },
         {
@@ -182,7 +167,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Premium",
             priceINR: "₹38,000",
             priceUSD: "$412",
-            warranty: "15 Years",
+
             tier: "standard",
         },
         {
@@ -190,7 +175,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Premium",
             priceINR: "₹38,000",
             priceUSD: "$412",
-            warranty: "Lifetime",
+
             tier: "standard",
         },
         {
@@ -198,7 +183,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Premium Plus",
             priceINR: "₹45,000",
             priceUSD: "$488",
-            warranty: "Lifetime",
+
             tier: "premium",
         },
         {
@@ -206,7 +191,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Premium Plus",
             priceINR: "₹45,000",
             priceUSD: "$488",
-            warranty: "Lifetime",
+
             tier: "premium",
         },
         {
@@ -214,7 +199,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Ultra Premium",
             priceINR: "₹52,000",
             priceUSD: "$563",
-            warranty: "Lifetime",
+
             tier: "premium",
         },
         {
@@ -222,7 +207,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Ultra Premium",
             priceINR: "₹58,000",
             priceUSD: "$628",
-            warranty: "Lifetime",
+
             tier: "premium",
         },
         {
@@ -230,7 +215,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Metal-Free",
             priceINR: "₹65,000",
             priceUSD: "$704",
-            warranty: "Lifetime",
+
             tier: "premium",
         },
         {
@@ -238,7 +223,7 @@ export const dentalImplants: TreatmentDetail = {
             type: "Metal-Free",
             priceINR: "₹75,000",
             priceUSD: "$813",
-            warranty: "Lifetime",
+
             tier: "premium",
         },
     ],
@@ -296,7 +281,7 @@ export const dentalImplants: TreatmentDetail = {
     whatIsIt: {
         title: "What Are Dental Implants?",
         description:
-            "Dental implants are the gold standard for tooth replacement worldwide, providing a permanent solution that mimics the natural structure of your teeth. At Zircon Dental, we've placed thousands of implants with a 99% success rate. A dental implant consists of three parts: a titanium post that's surgically placed into your jawbone, an abutment that connects the post to your new tooth, and a custom-crafted crown that looks and functions like your natural tooth.",
+            "Dental implants are one option for tooth replacement worldwide, providing a permanent solution that mimics the natural structure of your teeth. At Zircon Dental, we've placed thousands of implants with a . A dental implant consists of three parts: a titanium post that's surgically placed into your jawbone, an abutment that connects the post to your new tooth, and a custom-crafted crown that looks and functions like your natural tooth.",
 
         parts: [
             {
@@ -336,7 +321,7 @@ export const dentalImplants: TreatmentDetail = {
         {
             title: "Long-Lasting Solution",
             description:
-                "With proper care, dental implants can last a lifetime, making them a cost-effective choice.",
+                "Implant maintenance and lifespan vary between individuals. A dentist can discuss follow-up care.",
             icon: "⏳",
         },
         {
@@ -362,7 +347,7 @@ export const dentalImplants: TreatmentDetail = {
                 "Individual implant crown",
                 "Preserves adjacent teeth",
                 "Natural look and feel",
-                "Lifetime warranty",
+
             ],
         },
         {
@@ -385,9 +370,9 @@ export const dentalImplants: TreatmentDetail = {
             popular: true,
             features: [
                 "Complete smile restoration",
-                "Same-day temporary teeth",
+                "Temporary teeth for selected cases",
                 "Fixed non-removable solution",
-                "Revolutionary same-day teeth",
+                "Temporary teeth for selected cases",
             ],
         },
         {
@@ -451,7 +436,7 @@ export const dentalImplants: TreatmentDetail = {
             features: [
                 "Titanium implant",
                 "Abutment & crown",
-                "5-year warranty",
+
             ],
         },
         {
@@ -461,8 +446,8 @@ export const dentalImplants: TreatmentDetail = {
             popular: true,
             features: [
                 "4 implants + full arch",
-                "Lifetime warranty",
-                "Same-day teeth",
+
+                "Temporary teeth for selected cases",
             ],
         },
         {
@@ -477,53 +462,22 @@ export const dentalImplants: TreatmentDetail = {
         },
     ],
 
-    emiStarting: "₹2,500/month",
-
-    beforeAfterCases: [
-        {
-            title: "Single Implant",
-            description: "Treatment completed successfully",
-        },
-        {
-            title: "All-on-4 Bridge",
-            description: "Treatment completed successfully",
-        },
-        {
-            title: "Front Tooth Replacement",
-            description: "Treatment completed successfully",
-        },
-    ],
+    beforeAfterCases: [],
 
     faqs: [
         {
-            question: "How much do dental implants cost?",
-            answer:
-                "Dental implants at Zircon start from ₹25,000 per implant. The total cost depends on the number of implants, type of restoration, and any additional procedures needed. We offer 0% EMI options and free consultations.",
-        },
-        {
             question: "Is dental implant surgery painful?",
             answer:
-                "Modern implant surgery is performed under local anesthesia and is virtually painless. Most patients report less discomfort than a tooth extraction. We also offer sedation options for anxious patients.",
+                "Implant surgery is performed under local anesthesia. Ask your dentist about expected discomfort and available options.",
         },
         {
             question: "How long do dental implants last?",
             answer:
-                "With proper care, dental implants can last a lifetime. The titanium post fuses permanently with your jawbone. The crown on top typically lasts 10-15 years before needing replacement.",
-        },
-        {
-            question: "What is the success rate of dental implants?",
-            answer:
-                "Our clinic maintains a 99% success rate for dental implants, which is among the highest in the industry. Success depends on proper planning, skilled placement, and good oral hygiene.",
-        },
-        {
-            question: "Can I get implants if I have diabetes?",
-            answer:
-                "Yes, most diabetic patients can receive dental implants. Well-controlled diabetes does not significantly affect implant success rates. Our team will evaluate your overall health during consultation.",
+                "Implant and crown lifespan varies between individuals. A dentist can discuss maintenance and follow-up care.",
         },
     ],
 
-    whyChooseUs:
-        "Zircon Dental & Cosmetic Centre is the premier destination for dental implant treatment. Our state-of-the-art clinic is equipped with 3D CBCT scanners, digital impression systems, and a dedicated implant surgery suite. Led by experienced implantologists with 15+ years of clinical experience, our team has successfully placed thousands of dental implants with a documented 99% success rate.",
+    whyChooseUs: "Treatment options and information are discussed following clinical assessment.",
 
     duration: "3-6 months total",
 

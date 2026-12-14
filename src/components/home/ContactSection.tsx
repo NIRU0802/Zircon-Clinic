@@ -536,8 +536,7 @@ const ContactSection = () => {
                 </h3>
 
                 <p className="text-gray-500 text-sm mt-3 max-w-xl">
-                  Fill out the form below and our team will get back to you
-                  within 2 hours.
+                  Fill out the form below to send an appointment enquiry to our clinic team.
                 </p>
 
               </div>
@@ -1407,8 +1406,7 @@ const ContactSection = () => {
                 ================================================= */}
 
                 <p className="text-xs text-gray-500 leading-relaxed">
-                  ✅ Free Consultation • ✅ We'll confirm within 2 hours • ✅
-                  No obligation
+                  Appointment enquiries are subject to clinic confirmation.
                 </p>
 
               </form>

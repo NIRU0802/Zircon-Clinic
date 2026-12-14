@@ -13,36 +13,22 @@ export const teethWhitening: TreatmentDetail = {
     heroImage:
         "https://images.unsplash.com/photo-1571772996211-2f02c9727629?q=80&w=1920",
 
-    tagline: "Brighter smile in just 60 minutes",
+    tagline: "Professional teeth whitening options",
 
     description:
-        "Professional teeth whitening for a dramatically brighter smile in just one visit.",
+        "Professional teeth whitening options are discussed based on tooth condition and patient goals.",
 
     longDescription:
-        "Our professional teeth whitening treatments safely remove stains caused by coffee, tea, tobacco, aging, and food pigments. Using dentist-supervised whitening systems, we can brighten your smile by up to 8 shades in a single appointment while protecting your enamel.",
+        "Professional whitening may help reduce some external tooth stains. Results vary depending on the cause and extent of discoloration, and a dental assessment can help determine suitable options.",
 
-    successRate: "100%",
-    badge: "Instant Results",
+    badge: "Treatment Options",
 
     metaTitle: "Professional Teeth Whitening | Zircon Dental",
 
     metaDescription:
-        "Professional LED teeth whitening with instant results. Brighten your smile safely by up to 8 shades in one visit.",
+        "Information about professional teeth whitening options at Zircon Dental in Wakad, Pune.",
 
-    heroStats: [
-        {
-            label: "Shades",
-            value: "8+",
-        },
-        {
-            label: "Time",
-            value: "60 Min",
-        },
-        {
-            label: "Safe",
-            value: "100%",
-        },
-    ],
+    heroStats: [],
 
     showPriceComparison: false,
     priceComparison: [],
@@ -63,33 +49,33 @@ export const teethWhitening: TreatmentDetail = {
     whatIsIt: {
         title: "What Is Professional Teeth Whitening?",
         description:
-            "Professional teeth whitening uses dentist-approved whitening gels activated with advanced LED technology to safely remove deep stains and discoloration without damaging your enamel.",
+            "Professional teeth whitening options can be discussed after an assessment of tooth condition and discoloration.",
     },
 
     benefits: [
         {
-            title: "Instant Results",
+            title: "Treatment Options",
             description: "Notice a visibly brighter smile after just one session.",
             icon: "⚡",
         },
         {
-            title: "Up To 8 Shades Whiter",
-            description: "Achieve dramatic whitening beyond over-the-counter products.",
+            title: "Whitening Options",
+            description: "Available whitening options depend on tooth condition and patient goals.",
             icon: "✨",
         },
         {
             title: "Safe Treatment",
-            description: "Performed under professional supervision for maximum safety.",
+            description: "Suitability and potential risks are discussed before treatment.",
             icon: "🛡️",
         },
         {
             title: "Minimal Sensitivity",
-            description: "Advanced whitening systems reduce post-treatment sensitivity.",
+            description: "Temporary sensitivity is possible after whitening treatment.",
             icon: "😊",
         },
         {
-            title: "Long Lasting",
-            description: "Results can last months with proper oral care.",
+            title: "Aftercare",
+            description: "The dentist can discuss aftercare following whitening treatment.",
             icon: "🦷",
         },
         {
@@ -101,15 +87,15 @@ export const teethWhitening: TreatmentDetail = {
     solutions: [
         {
             title: "In-Office Whitening",
-            subtitle: "Instant results in one appointment",
+            subtitle: "Treatment timing varies by individual",
             bestFor: "Quick smile enhancement",
             price: "From ₹12,000",
             popular: true,
             features: [
                 "LED activated whitening",
-                "Up to 8 shades brighter",
+                "Whitening approach based on assessment",
                 "60-minute procedure",
-                "Immediate results",
+                "Results vary by individual",
             ],
         },
         {
@@ -205,55 +191,37 @@ export const teethWhitening: TreatmentDetail = {
         },
     ],
 
-    emiStarting: "₹1,000/month",
+    beforeAfterCases: [],
 
-    beforeAfterCases: [
-        {
-            title: "Coffee Stains",
-            description:
-                "Smile brightened by over 7 shades after one session.",
-        },
-        {
-            title: "Smoking Stains",
-            description:
-                "Deep discoloration significantly reduced with professional whitening.",
-        },
-        {
-            title: "Wedding Smile",
-            description:
-                "Instant whitening completed before a special occasion.",
-        },
-    ],
     faqs: [
         {
             question: "How long do whitening results last?",
             answer:
-                "Professional teeth whitening results typically last between 6 months and 2 years depending on your diet, oral hygiene, and lifestyle habits. Regular touch-ups help maintain your brighter smile.",
+                "The duration of whitening results varies by person and depends on several factors. Your dentist can discuss expected results and aftercare.",
         },
         {
             question: "Is professional teeth whitening safe?",
             answer:
-                "Yes. Our whitening treatments are completely safe when performed under the supervision of our dentists. The products are specially formulated to protect your enamel while effectively removing stains.",
+                "Suitability, potential risks, and expected results can be discussed with your dentist before treatment.",
         },
         {
             question: "Will my teeth become sensitive?",
             answer:
-                "Some patients may experience mild temporary sensitivity, but it usually disappears within 24–48 hours. We use advanced desensitizing agents to minimize discomfort.",
+                "Temporary sensitivity may occur after whitening treatment. Discuss expected effects and aftercare with your dentist.",
         },
         {
             question: "Can whitening remove all stains?",
             answer:
-                "Professional whitening is highly effective for stains caused by coffee, tea, tobacco, wine, and aging. Certain internal stains may require veneers or other cosmetic treatments.",
+                "Whitening may help with some external stains. Other types of discoloration may require a different approach, which can be discussed during assessment.",
         },
         {
             question: "How many shades whiter can my teeth become?",
             answer:
-                "Most patients achieve an improvement of 4–8 shades after a professional whitening session, depending on their original tooth color and type of staining.",
+                "The degree of whitening varies by person and depends on the cause and extent of discoloration.",
         },
     ],
 
-    whyChooseUs:
-        "Our cosmetic dentistry team uses premium professional whitening systems with advanced LED technology to safely brighten your smile while protecting your enamel. Every treatment is customized to achieve natural-looking, long-lasting results with minimal sensitivity.",
+    whyChooseUs: "Treatment options and information are discussed following clinical assessment.",
 
     duration: "60–90 Minutes",
     recovery: "No Downtime",

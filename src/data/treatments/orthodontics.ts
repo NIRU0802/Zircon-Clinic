@@ -20,18 +20,13 @@ export const orthodontics: TreatmentDetail = {
     longDescription:
         "Comprehensive orthodontic solutions using the latest technology to correct crooked teeth, bite problems, spacing, and jaw alignment while creating healthy, confident smiles.",
 
-    successRate: "99%",
     badge: "All Ages Welcome",
 
     metaTitle: "Orthodontics | Braces & Clear Aligners",
     metaDescription:
         "Metal braces, ceramic braces, clear aligners, and lingual braces with personalized treatment plans.",
 
-    heroStats: [
-        { label: "Success", value: "99%" },
-        { label: "Patients", value: "5000+" },
-        { label: "Experience", value: "15+ Years" },
-    ],
+    heroStats: [],
 
     showPriceComparison: false,
     priceComparison: [],
@@ -213,23 +208,13 @@ export const orthodontics: TreatmentDetail = {
         },
     ],
 
-    emiStarting: "₹2,500/month",
+    beforeAfterCases: [],
 
-    beforeAfterCases: [
-        {
-            title: "Crowded Teeth",
-            description: "18-month orthodontic correction",
-        },
-        {
-            title: "Deep Bite",
-            description: "Clear aligner treatment",
-        },
-    ],
     faqs: [
         {
             question: "Which is better: braces or clear aligners?",
             answer:
-                "Both are highly effective. Metal braces are ideal for complex orthodontic problems, while clear aligners are nearly invisible, removable, and preferred by adults and working professionals.",
+                "Braces and clear aligners have different uses and considerations. Your orthodontist can recommend an option based on your clinical needs and preferences.",
         },
         {
             question: "How long does orthodontic treatment take?",
@@ -253,8 +238,7 @@ export const orthodontics: TreatmentDetail = {
         },
     ],
 
-    whyChooseUs:
-        "Our orthodontic specialists combine years of experience with digital smile planning, 3D scanning, and advanced orthodontic technology to create personalized treatment plans. We offer everything from traditional braces to premium clear aligners, ensuring the right solution for every patient.",
+    whyChooseUs: "Treatment options and information are discussed following clinical assessment.",
 
     duration: "6–24 months",
 

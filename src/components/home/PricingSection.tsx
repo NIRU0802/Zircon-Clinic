@@ -19,12 +19,11 @@ const pricingPlans = [
     badge: "Fastest Option",
     features: [
       "Titanium Implant Post",
-      "Same-Day Temporary Crown",
+      "Temporary crown subject to assessment",
       "3D CBCT Scan & Planning",
       "No Bone Grafting Wait",
       "Local Anesthesia",
       "Final Crown in 2 Days",
-      "Min 5 Year Warranty",
     ],
     color: "from-gold-500 to-amber-500",
   },
@@ -44,7 +43,6 @@ const pricingPlans = [
       "Digital X-Ray & Planning",
       "Local Anesthesia",
       "2 Follow-up Visits",
-      "Min 5 Year Warranty",
     ],
     color: "from-primary-500 to-primary-400",
   },
@@ -62,10 +60,9 @@ const pricingPlans = [
       "Full Arch Prosthesis",
       "3D CBCT Scan & Planning",
       "Surgical Guide (Digital)",
-      "Temporary Teeth Same Day",
+      "Temporary teeth may be considered for selected cases",
       "Final Zirconia Bridge",
       "5 Follow-up Visits",
-      "Min 5 Year Warranty",
       "Free Annual Checkup",
     ],
     color: "from-cta-600 to-blue-500",
@@ -84,10 +81,9 @@ const pricingPlans = [
       "8-12 Titanium Implants",
       "3D CBCT Scan & Planning",
       "Surgical Guide (Digital)",
-      "Temporary Teeth Same Day",
+      "Temporary teeth may be considered for selected cases",
       "Final Zirconia Bridges",
       "8 Follow-up Visits",
-      "5 Year Warranty",
       "Free Annual Checkups",
       "VIP Aftercare Package",
     ],
@@ -119,7 +115,7 @@ const PricingSection = () => {
         <SectionTitle
           subtitle="Our Pricing"
           title="Transparent & Affordable Pricing"
-          description="Quality dental care at competitive prices. No hidden charges. 0% EMI options available on all treatments."
+          description="Treatment prices are indicative and may vary by individual treatment plan."
         />
 
         {/* ========================================
@@ -198,13 +194,6 @@ const PricingSection = () => {
                       {plan.price}
                     </span>
                   </div>
-                  <p className="text-xs text-gray-400 mt-2">
-                    EMI starting ₹
-                    {Math.round(
-                      parseInt(plan.price.replace(/,/g, "")) / 12
-                    ).toLocaleString()}
-                    /month
-                  </p>
                 </div>
 
                 {/* Divider */}
@@ -286,8 +275,7 @@ const PricingSection = () => {
             <p className="text-xs text-gray-600 text-center">
               💡 <strong>Note:</strong> Prices may vary based on case
               complexity. Final pricing provided after consultation.
-              <strong> 0% EMI available</strong> on treatments above
-              ₹20,000. All prices include consultation & follow-up visits.
+              Final pricing is discussed after assessment.
             </p>
           </div>
 

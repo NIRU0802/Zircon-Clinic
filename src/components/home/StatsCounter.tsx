@@ -52,19 +52,19 @@ const StatsCounter = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <span className="inline-flex items-center gap-2 text-gold-400 text-sm font-semibold tracking-[0.25em] uppercase mb-4">
+          {STATS.length > 0 && <span className="inline-flex items-center gap-2 text-gold-400 text-sm font-semibold tracking-[0.25em] uppercase mb-4">
             <span className="w-8 h-px bg-gold-400" />
             Our Achievements
             <span className="w-8 h-px bg-gold-400" />
-          </span>
+          </span>}
 
-          <h2 className="heading-lg text-white">
+          {STATS.length > 0 && <h2 className="heading-lg text-white">
             Numbers That{" "}
             <span className="text-gold-400">Speak</span> for Themselves
-          </h2>
+          </h2>}
         </motion.div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-4">
+        {STATS.length > 0 && <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-4">
           {STATS.map((stat, index) => {
             const finalValue =
               `${stat.value.toLocaleString("en-US")}${stat.suffix}`;
@@ -111,7 +111,7 @@ const StatsCounter = () => {
               </motion.div>
             );
           })}
-        </div>
+        </div>}
       </div>
     </section>
   );

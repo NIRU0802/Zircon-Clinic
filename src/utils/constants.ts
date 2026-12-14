@@ -4,7 +4,7 @@ export const SITE_CONFIG = {
   tagline: "Where Smiles Meet Excellence",
 
   description:
-    "Pune's premier dental implant clinic offering world-class treatments. Dental Implants, Smile Design, Root Canal, Orthodontics, Cosmetic Dentistry & more in Wakad, Pune.",
+    "Dental implants, smile design, root canal treatment, orthodontics and cosmetic dentistry at Zircon Dental & Implant Studio in Wakad, Pune.",
 
   phone: "+91 75586 97707",
   email: "Zircondental77@gmail.com",
@@ -65,9 +65,4 @@ export const SITE_CONFIG = {
   ],
 };
 
-export const STATS = [
-  { value: 10000, suffix: "+", label: "Happy Patients", icon: "😊" },
-  { value: 10, suffix: "+", label: "Years Experience", icon: "🏆" },
-  { value: 2500, suffix: "+", label: "Dental Implants", icon: "🦷" },
-  { value: 99, suffix: "%", label: "Success Rate", icon: "⭐" },
-];
+export const STATS: { value: number; suffix: string; label: string; icon: string }[] = [];

@@ -87,9 +87,6 @@ export default function BrandComparisonTable({
                 <th className="px-6 py-4 text-sm font-semibold">
                   Price (USD)
                 </th>
-                <th className="px-6 py-4 text-sm font-semibold">
-                  Warranty
-                </th>
               </tr>
             </thead>
 
@@ -134,9 +131,6 @@ export default function BrandComparisonTable({
                         {item.priceUSD}
                       </td>
 
-                      <td className="px-6 py-4 text-gray-600">
-                        {item.warranty}
-                      </td>
                     </motion.tr>
                   )
                 )}
@@ -193,15 +187,6 @@ export default function BrandComparisonTable({
                     </span>
                   </div>
 
-                  <div className="mt-1 flex justify-between text-sm">
-                    <span className="text-gray-500">
-                      Warranty
-                    </span>
-
-                    <span className="font-medium text-gray-700">
-                      {item.warranty}
-                    </span>
-                  </div>
                 </motion.div>
               )
             )}

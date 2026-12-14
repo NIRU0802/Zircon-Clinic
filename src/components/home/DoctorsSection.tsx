@@ -12,11 +12,7 @@ const doctorMeta = [
   {
     accent: "primary",
     roleLabel: "Head Dentist",
-    stats: [
-      { title: "10+", subtitle: "Years" },
-      { title: "12K+", subtitle: "Patients" },
-      { title: "3-Day", subtitle: "Smile Rehab" },
-    ],
+    stats: [] as { title: string; subtitle: string }[],
     expertise: [
       "Full Mouth Rehab",
       "Dental Implants",
@@ -26,11 +22,7 @@ const doctorMeta = [
   {
     accent: "gold",
     roleLabel: "Chief Implantologist",
-    stats: [
-      { title: "5+", subtitle: "Years" },
-      { title: "10K+", subtitle: "Patients" },
-      { title: "98%", subtitle: "Success" },
-    ],
+    stats: [] as { title: string; subtitle: string }[],
     expertise: [
       "Dental Implants",
       "All-on-4",
@@ -94,15 +86,6 @@ const DoctorsSection = () => {
 
                       <div className="absolute inset-0 bg-gradient-to-t from-dark-900/80 via-dark-900/20 to-transparent" />
 
-                      <div
-                        className={`absolute right-4 top-4 rounded-full px-3 py-1.5 text-xs font-bold ${
-                          isGold
-                            ? "bg-gold-gradient text-dark-900"
-                            : "bg-primary-gradient text-white"
-                        }`}
-                      >
-                        {doctor.experience}
-                      </div>
 
                       <div className="absolute bottom-0 left-0 right-0 p-6">
                         <span
@@ -142,7 +125,7 @@ const DoctorsSection = () => {
                       </p>
 
                       {/* Stats */}
-                      <div className="mb-5 grid grid-cols-3 gap-2 border-t border-gray-100 pt-4">
+                      {meta.stats.length > 0 && <div className="mb-5 grid grid-cols-3 gap-2 border-t border-gray-100 pt-4">
                         {meta.stats.map((s, idx) => (
                           <div
                             key={idx}
@@ -163,7 +146,7 @@ const DoctorsSection = () => {
                             </p>
                           </div>
                         ))}
-                      </div>
+                      </div>}
 
                       {/* Expertise */}
                       <div className="mb-5">

@@ -1,32 +1,25 @@
 export const pricingFaqs = [
   {
-    question: "Are there any hidden charges?",
-    answer:
-      "Absolutely not. Our prices include consultation, procedure, materials, and follow-up visits. The price quoted is the price you pay. No surprises.",
-  },
-  {
-    question: "Do you offer EMI / installment options?",
-    answer:
-      "Yes! We offer 0% EMI options on treatments above ₹20,000 through multiple banking partners. EMI tenure from 3 to 24 months. No-cost EMI available on select plans.",
+    question: "What payment methods do you accept?",
+    answer: "We accept cash, credit/debit cards, UPI and bank transfers.",
   },
   {
     question: "What payment methods do you accept?",
-    answer:
-      "We accept cash, all major credit/debit cards, UPI (Google Pay, PhonePe, Paytm), bank transfers, and cheques. EMI through HDFC, ICICI, SBI, Bajaj Finserv, and more.",
+    answer: "We accept cash, credit/debit cards, UPI and bank transfers.",
   },
   {
     question: "Does insurance cover dental implants?",
     answer:
-      "Many dental insurance plans cover a portion of implant costs. We can provide detailed invoices and documentation for your insurance claim. Check with your provider for specifics.",
+      "Insurance coverage varies by plan. Check with your insurer to confirm whether a treatment is covered.",
   },
   {
     question: "Who is a good candidate for an Immediate Load Implant?",
     answer:
-      "Most patients are suitable candidates for Immediate Load Implants after a thorough clinical evaluation. This treatment can also be successfully performed in many patients with diabetes, high blood pressure, or those taking blood thinners, provided their medical condition is well controlled and assessed by our dental team.",
+      "Suitability for immediate load implants depends on an individual clinical assessment. A dentist can explain options based on your oral and general health.",
   },
   {
     question: "Why are your prices lower than other cities?",
     answer:
-      "Pune offers excellent dental care at competitive prices compared to Mumbai or Delhi. We maintain affordability by optimizing operations while never compromising on quality of materials or care.",
+      "Treatment prices vary by clinic, materials and individual treatment plan. Contact the clinic to discuss current pricing.",
   },
 ];

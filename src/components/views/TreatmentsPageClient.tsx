@@ -184,11 +184,11 @@ export default function TreatmentsPage() {
           >
             {[
               { icon: "🩺", value: "Free", label: "Consultation" },
-              { icon: "💳", value: "0% EMI", label: "Available" },
+              { icon: "💳", value: "UPI", label: "Payment option" },
               {
                 icon: "🛡️",
-                value: "Warranty",
-                label: "On All Treatments",
+                value: "Cards",
+                label: "Payment option",
               },
               { icon: "⭐", value: "4.9★", label: "Google Rating" },
             ].map((item, i) => (
@@ -240,19 +240,18 @@ export default function TreatmentsPage() {
 
             <h2 className="heading-lg text-white mb-6">
               Book a{" "}
-              <span className="text-gold-400">Free Consultation</span>{" "}
+              <span className="text-gold-400">Consultation</span>{" "}
               Today
             </h2>
 
             <p className="text-gray-400 max-w-xl mx-auto mb-4 font-light">
               Our specialists will examine, diagnose, and recommend the
-              best treatment plan for you â€” absolutely free. No
-              obligation, no pressure.
+              Treatment options and costs are discussed during your
+              consultation.
             </p>
 
             <p className="text-gray-600 text-sm mb-10">
-              âœ… Free Consultation &nbsp;â€¢&nbsp; âœ… Same Day Appointment
-              &nbsp;â€¢&nbsp; âœ… 0% EMI Available
+              Appointment availability depends on scheduling.
             </p>
 
             <div className="flex flex-wrap justify-center gap-4">
@@ -262,7 +261,7 @@ export default function TreatmentsPage() {
                 size="lg"
                 icon={<FiArrowRight />}
               >
-                Book Free Consultation
+                Book Consultation
               </GradientButton>
               <GradientButton
                 href="/pricing"
